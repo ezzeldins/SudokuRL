@@ -173,6 +173,9 @@ func (m *model) onTick() {
 		if m.g.done {
 			m.lastStep = time.Now().Add(1200 * time.Millisecond) // wait a bit at the end
 		}
+		if m.g.stuck {
+			m.auto = false // stop, so you can read why
+		}
 	}
 	if m.sess != nil {
 		v := m.sess.snapshot()
@@ -285,9 +288,10 @@ func (m *model) startGame(pol string) {
 		}
 	}
 	e = m.cfg.newEnv(m.b, uint64(time.Now().UnixNano()))
+	sure := always
 	switch pol {
 	case polTrained:
-		f, feat = m.agent.Greedy, m.feat
+		f, feat, sure = m.agent.Greedy, m.feat, surePolicy(m.agent)
 	case polBFS:
 		var ok bool
 		if f, ok = bfsPolicyFor(e); !ok {
@@ -302,9 +306,9 @@ func (m *model) startGame(pol string) {
 		}
 	}
 	if pol == polRandom {
-		f = randomPolicy(e.NumActions(), uint64(time.Now().UnixNano()))
+		f, sure = randomPolicy(e.NumActions(), uint64(time.Now().UnixNano())), nil
 	}
-	m.g = newGame(e, pol, f, feat)
+	m.g = newGame(e, pol, f, sure, feat)
 	m.lastStep = time.Now()
 }
 
@@ -703,6 +707,8 @@ func (m model) viewPlay() string {
 	switch {
 	case g.done && g.won:
 		status = sGold.Render("★ reached the goal")
+	case g.stuck:
+		status = sBad.Render("✗ stuck, game stopped")
 	case g.done:
 		status = sBad.Render("✗ game over")
 	}

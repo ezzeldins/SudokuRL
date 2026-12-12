@@ -2,6 +2,7 @@ package tui
 
 import (
 	"fmt"
+	"math"
 	"math/rand/v2"
 
 	"github.com/charmbracelet/lipgloss"
@@ -33,6 +34,7 @@ type game struct {
 	e        env.Env
 	name     string
 	pol      func(rl.Obs) int
+	sure     func(rl.Obs) bool // true: the policy always picks the same action here. nil: it is random.
 	feat     bool
 	obs      rl.Obs
 	steps    int
@@ -46,25 +48,37 @@ type game struct {
 	games    int // games played with this policy
 	wins     int
 	sumMoves int
+	stuck    bool        // the game stopped because the agent can never reach the goal
+	seen     map[int]int // squares since the last pick that was not sure
+	lastLine string      // the last log line, to join lines that repeat
+	repeat   int
 }
 
-func newGame(e env.Env, name string, pol func(rl.Obs) int, feat bool) *game {
-	g := &game{e: e, name: name, pol: pol, feat: feat, maxSteps: 10 * e.Board().N}
+func newGame(e env.Env, name string, pol func(rl.Obs) int, sure func(rl.Obs) bool, feat bool) *game {
+	g := &game{e: e, name: name, pol: pol, sure: sure, feat: feat, maxSteps: 10 * e.Board().N}
 	g.reset()
 	return g
 }
 
 func (g *game) reset() {
 	g.obs = train.Obs(g.e, g.e.Reset(), g.feat)
-	g.steps, g.reward, g.done, g.won, g.dice = 0, 0, false, false, 0
+	g.steps, g.reward, g.done, g.won, g.dice, g.stuck = 0, 0, false, false, 0, false
 	g.trail = []int{g.e.Pos()}
-	g.log = nil
+	g.seen = map[int]int{g.e.Pos(): 1}
+	g.log, g.lastLine, g.repeat = nil, "", 0
 	if v, ok := g.e.(*env.Versus); ok && v.FirstMove != nil {
 		g.addLog(sOpp.Render("other ") + moveText(*v.FirstMove, v.Board()))
 	}
 }
 
+// addLog adds a line. When the same line comes again, it shows "×2", "×3" and so on.
 func (g *game) addLog(s string) {
+	if s == g.lastLine && len(g.log) > 0 {
+		g.repeat++
+		g.log[len(g.log)-1] = s + sMuted.Render(fmt.Sprintf(" ×%d", g.repeat))
+		return
+	}
+	g.lastLine, g.repeat = s, 1
 	g.log = append(g.log, s)
 	if len(g.log) > 200 {
 		g.log = g.log[len(g.log)-200:]
@@ -78,6 +92,7 @@ func (g *game) step() {
 		return
 	}
 	a := g.pol(g.obs)
+	sure := g.sure != nil && g.sure(g.obs)
 	st := g.e.Step(a)
 	g.steps++
 	g.reward += st.Reward
@@ -101,11 +116,20 @@ func (g *game) step() {
 		}
 	}
 	g.obs = train.Obs(g.e, st.State, g.feat)
-	if st.Done || g.steps >= g.maxSteps {
-		g.done, g.won = true, st.Won
+	var why []string
+	if !st.Done {
+		why = g.checkStuck(st.Info, sure)
+	}
+	if st.Done || g.steps >= g.maxSteps || why != nil {
+		g.done, g.won, g.stuck = true, st.Won, why != nil
 		g.games++
 		g.sumMoves += g.steps
-		if st.Won {
+		if g.stuck {
+			g.addLog(sBad.Render(why[0]))
+			for _, l := range why[1:] {
+				g.addLog(sMuted.Render("  " + l))
+			}
+		} else if st.Won {
 			g.wins++
 			g.addLog(sGold.Render(fmt.Sprintf("★ goal in %d moves, total reward %.0f", g.steps, g.reward)))
 		} else if st.Done {
@@ -115,6 +139,113 @@ func (g *game) step() {
 		}
 	}
 }
+
+// checkStuck says why the agent can never reach the goal from here, or nil.
+// It only looks at policies that always pick the same action in a state,
+// because a random pick can always get out.
+func (g *game) checkStuck(in env.Info, sure bool) []string {
+	if g.sure == nil {
+		return nil
+	}
+	switch x := g.e.(type) {
+	case *env.Dynamic:
+		return g.checkLoop(in, sure)
+	case *env.Single:
+		if x.Config().Mode == env.Choose {
+			return g.checkLoop(in, sure)
+		}
+		if x.Config().AllowPass && in.Event == env.Pass && !g.feat {
+			return g.checkPass(x)
+		}
+	}
+	return nil
+}
+
+// checkLoop is for games with no luck: the agent picks the dice, and the
+// board does not change in a game. Then the same square always gives the
+// same pick. So if the agent comes back to a square, and every pick on the
+// way was sure, it goes round the same loop for ever.
+// We stop on the third visit, so you can see the loop two times.
+func (g *game) checkLoop(in env.Info, sure bool) []string {
+	pos := g.e.Pos()
+	if !sure {
+		clear(g.seen)
+	}
+	g.seen[pos]++
+	if g.seen[pos] < 3 {
+		return nil
+	}
+	if in.Event == env.Invalid {
+		return append([]string{
+			fmt.Sprintf("✗ stuck at square %d", in.From),
+			fmt.Sprintf("it picks dice %d every time.", in.Dice),
+			fmt.Sprintf("%d + %d = %d is past %d,", in.From, in.Dice, in.From+in.Dice, g.e.Board().N),
+			fmt.Sprintf("so it stays on %d.", in.From),
+		}, g.advice(false)...)
+	}
+	return append([]string{
+		"✗ stuck in a loop",
+		fmt.Sprintf("it comes back to square %d", pos),
+		"again and again.",
+	}, g.advice(true)...)
+}
+
+// checkPass is for random dice with pass. If the agent passes on all
+// 6 rolls on this square, it will never move again.
+func (g *game) checkPass(x *env.Single) []string {
+	pos, sh := x.Pos(), x.ShieldLeft()
+	for roll := 1; roll <= 6; roll++ {
+		o := rl.Obs{S: x.Encode(pos, roll, sh)}
+		if !g.sure(o) || x.Actions()[g.pol(o)] != env.ActPass {
+			return nil
+		}
+	}
+	return append([]string{
+		fmt.Sprintf("✗ stuck at square %d", pos),
+		"it passes on every roll,",
+		"so it never moves again.",
+	}, g.advice(false)...)
+}
+
+// advice says what to do about a stuck agent.
+// The lines are short, so they fit in the smallest side panel.
+func (g *game) advice(loop bool) []string {
+	switch {
+	case g.name == polTrained && loop:
+		return []string{"Maybe it needs more training.", "Or the loop pays more reward", "than the goal."}
+	case g.name == polTrained:
+		return []string{"It needs more training."}
+	case loop:
+		return []string{"On this board, the loop pays", "more reward than the goal."}
+	}
+	return nil
+}
+
+// surePolicy says if a trained agent always picks the same action in a state.
+// A table agent is not sure when two actions have the same best value,
+// because then it picks one of them at random. The DQN is always sure.
+func surePolicy(l rl.Learner) func(rl.Obs) bool {
+	t, ok := l.(rl.Tabular)
+	if !ok {
+		return func(rl.Obs) bool { return true }
+	}
+	return func(o rl.Obs) bool {
+		q := t.QTable()[o.S]
+		best, n := math.Inf(-1), 0
+		for _, v := range q {
+			switch {
+			case v > best:
+				best, n = v, 1
+			case v == best:
+				n++
+			}
+		}
+		return n == 1
+	}
+}
+
+// always is for policies with no luck at all (BFS and value iteration).
+func always(rl.Obs) bool { return true }
 
 func moveText(in env.Info, b *board.Board) string {
 	ev := ""

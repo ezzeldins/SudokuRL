@@ -675,6 +675,10 @@ On B100 its greedy path also has less snake risk. When ε goes down to almost 0,
 Yes. On B100, 50 episodes are enough for the best game in 9 of 10 seeds (Q-Learning), and 400 episodes for all seeds and all three algorithms.
 With 10 episodes, no seed finds it. Q-Learning converges at episode 35 on B100.
 So the 4 000 episodes of the main test are much more than needed. The board is small (606 Q values), and every move gives an update.
+But too few episodes can also make a trap. On a square that the agent has not seen much, the best value can be a move that is too far, or "pass" for every roll.
+Then the agent stays on the same square, sees the same state, and makes the same pick again, for ever.
+We saw this in the app with Monte Carlo and DQN after 100 episodes when the board is new every game, and with the table agents after 100 to 300 episodes with random dice and pass.
+The app now finds this and stops the game. In our tests, it did not happen after 3 000 episodes (the default in the app).
 
 **Q13. What happens when the board size increases?**
 - The Q table grows with N (186 values for N = 30, 2 406 for N = 400).

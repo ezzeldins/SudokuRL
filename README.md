@@ -93,6 +93,8 @@ The menu has these screens:
 | Settings | board, game mode, algorithm, episodes, alpha, gamma, epsilon, reward |
 
 Keys are always shown at the bottom of the screen. `esc` goes back to the menu. In the menu, `q` quits.
+In Play, the app finds an agent that can never reach the goal: it picks a move that is too far again and again, it goes round a loop, or it passes on every roll.
+Then the game stops, says why, and auto play turns off. Press `a` to go on.
 You can start in another game mode: `./bin/dicerl tui -mode versus` (modes: `choose`, `random+pass`, `random`, `random+shield`, `dynamic`, `versus`).
 
 | | |
