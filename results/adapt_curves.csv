@@ -1,0 +1,641 @@
+suite,board,algo,variant,kind,episode,reward,reward_sd,moves,moves_sd,success,success_sd,eps
+adapt,B100-new,Warm start (old Q table from board A),,train,15,84.2000,17.5005,26.4333,5.5195,1.0000,0.0000,0.4910
+adapt,B100-new,Warm start (old Q table from board A),,train,30,84.7800,24.0231,27.1467,8.4920,1.0000,0.0000,0.4721
+adapt,B100-new,Warm start (old Q table from board A),,train,45,86.1933,20.4523,27.5467,6.3580,1.0000,0.0000,0.4540
+adapt,B100-new,Warm start (old Q table from board A),,train,60,91.6267,11.1843,25.5867,5.6295,1.0000,0.0000,0.4366
+adapt,B100-new,Warm start (old Q table from board A),,train,75,93.4133,19.5789,25.1533,7.1685,1.0000,0.0000,0.4199
+adapt,B100-new,Warm start (old Q table from board A),,train,90,105.2400,11.5093,21.2600,5.1244,1.0000,0.0000,0.4038
+adapt,B100-new,Warm start (old Q table from board A),,train,105,105.4600,9.7206,21.3200,2.7482,1.0000,0.0000,0.3883
+adapt,B100-new,Warm start (old Q table from board A),,train,120,115.6133,8.5226,17.8800,2.8242,1.0000,0.0000,0.3734
+adapt,B100-new,Warm start (old Q table from board A),,train,135,117.9600,9.6432,16.7800,3.3274,1.0000,0.0000,0.3590
+adapt,B100-new,Warm start (old Q table from board A),,train,150,115.4867,7.7331,17.4133,2.4809,1.0000,0.0000,0.3453
+adapt,B100-new,Warm start (old Q table from board A),,train,165,115.4000,9.7135,17.5067,2.9227,1.0000,0.0000,0.3320
+adapt,B100-new,Warm start (old Q table from board A),,train,180,121.7067,6.2767,16.0867,2.8363,1.0000,0.0000,0.3193
+adapt,B100-new,Warm start (old Q table from board A),,train,195,123.8267,8.1457,15.4933,2.0671,1.0000,0.0000,0.3070
+adapt,B100-new,Warm start (old Q table from board A),,train,210,124.0067,8.5266,14.9933,2.1826,1.0000,0.0000,0.2953
+adapt,B100-new,Warm start (old Q table from board A),,train,225,125.4333,9.0717,14.8933,2.0226,1.0000,0.0000,0.2839
+adapt,B100-new,Warm start (old Q table from board A),,train,240,128.4467,7.2474,13.6733,1.6690,1.0000,0.0000,0.2730
+adapt,B100-new,Warm start (old Q table from board A),,train,255,128.1267,8.0945,14.1067,1.7974,1.0000,0.0000,0.2626
+adapt,B100-new,Warm start (old Q table from board A),,train,270,129.8267,9.9370,13.2733,1.9042,1.0000,0.0000,0.2525
+adapt,B100-new,Warm start (old Q table from board A),,train,285,130.6800,9.3552,12.9200,1.4514,1.0000,0.0000,0.2428
+adapt,B100-new,Warm start (old Q table from board A),,train,300,129.9800,8.0658,13.4533,1.7395,1.0000,0.0000,0.2335
+adapt,B100-new,Warm start (old Q table from board A),,train,315,129.0533,9.1709,13.9200,2.2810,1.0000,0.0000,0.2245
+adapt,B100-new,Warm start (old Q table from board A),,train,330,132.4067,9.2889,12.9733,1.5464,1.0000,0.0000,0.2159
+adapt,B100-new,Warm start (old Q table from board A),,train,345,131.1867,7.5027,12.9667,1.9700,1.0000,0.0000,0.2076
+adapt,B100-new,Warm start (old Q table from board A),,train,360,130.9200,10.3493,13.1533,2.2689,1.0000,0.0000,0.1997
+adapt,B100-new,Warm start (old Q table from board A),,train,375,133.0067,8.7839,12.1533,1.4977,1.0000,0.0000,0.1920
+adapt,B100-new,Warm start (old Q table from board A),,train,390,133.8000,10.8324,12.3733,1.5808,1.0000,0.0000,0.1846
+adapt,B100-new,Warm start (old Q table from board A),,train,405,129.8667,7.7481,13.0067,1.3062,1.0000,0.0000,0.1776
+adapt,B100-new,Warm start (old Q table from board A),,train,420,132.5533,6.3045,12.3067,1.2497,1.0000,0.0000,0.1707
+adapt,B100-new,Warm start (old Q table from board A),,train,435,133.1800,8.7553,12.6800,1.3465,1.0000,0.0000,0.1642
+adapt,B100-new,Warm start (old Q table from board A),,train,450,132.6000,9.3456,12.7933,2.3422,1.0000,0.0000,0.1579
+adapt,B100-new,Warm start (old Q table from board A),,train,465,136.9933,9.8576,12.1600,1.6541,1.0000,0.0000,0.1518
+adapt,B100-new,Warm start (old Q table from board A),,train,480,135.6133,8.6830,11.9067,1.4677,1.0000,0.0000,0.1460
+adapt,B100-new,Warm start (old Q table from board A),,train,495,138.2333,10.4047,11.3933,1.3264,1.0000,0.0000,0.1404
+adapt,B100-new,Warm start (old Q table from board A),,train,510,137.6467,11.5511,11.6000,1.7078,1.0000,0.0000,0.1350
+adapt,B100-new,Warm start (old Q table from board A),,train,525,137.3867,9.9154,11.6800,1.2280,1.0000,0.0000,0.1298
+adapt,B100-new,Warm start (old Q table from board A),,train,540,137.1267,9.6607,11.6467,1.4443,1.0000,0.0000,0.1249
+adapt,B100-new,Warm start (old Q table from board A),,train,555,137.2667,9.8305,11.5867,1.4235,1.0000,0.0000,0.1201
+adapt,B100-new,Warm start (old Q table from board A),,train,570,137.3600,9.1272,11.6333,1.2548,1.0000,0.0000,0.1155
+adapt,B100-new,Warm start (old Q table from board A),,train,585,137.8667,11.4651,11.6533,1.7213,1.0000,0.0000,0.1110
+adapt,B100-new,Warm start (old Q table from board A),,train,600,138.7733,9.1932,11.1733,1.2916,1.0000,0.0000,0.1068
+adapt,B100-new,Warm start (old Q table from board A),,train,615,138.9533,10.8385,10.9533,1.3022,1.0000,0.0000,0.1027
+adapt,B100-new,Warm start (old Q table from board A),,train,630,139.1800,9.7897,11.1133,1.2074,1.0000,0.0000,0.0987
+adapt,B100-new,Warm start (old Q table from board A),,train,645,139.2600,9.7183,11.0133,1.1854,1.0000,0.0000,0.0950
+adapt,B100-new,Warm start (old Q table from board A),,train,660,138.7200,11.1765,11.2267,1.6276,1.0000,0.0000,0.0913
+adapt,B100-new,Warm start (old Q table from board A),,train,675,137.9467,11.0568,11.2867,1.5682,1.0000,0.0000,0.0878
+adapt,B100-new,Warm start (old Q table from board A),,train,690,139.8000,9.3983,10.9467,1.3600,1.0000,0.0000,0.0844
+adapt,B100-new,Warm start (old Q table from board A),,train,705,140.1533,10.0187,10.6467,1.2176,1.0000,0.0000,0.0812
+adapt,B100-new,Warm start (old Q table from board A),,train,720,139.3133,9.9322,11.1667,1.0928,1.0000,0.0000,0.0781
+adapt,B100-new,Warm start (old Q table from board A),,train,735,139.6800,10.3946,10.7400,1.2829,1.0000,0.0000,0.0751
+adapt,B100-new,Warm start (old Q table from board A),,train,750,138.9133,9.6926,11.0800,0.8748,1.0000,0.0000,0.0722
+adapt,B100-new,Warm start (old Q table from board A),,train,765,139.9000,10.2226,10.8067,1.3787,1.0000,0.0000,0.0694
+adapt,B100-new,Warm start (old Q table from board A),,train,780,139.9200,10.6796,10.8800,1.2796,1.0000,0.0000,0.0668
+adapt,B100-new,Warm start (old Q table from board A),,train,795,140.8067,11.2541,10.5800,1.3267,1.0000,0.0000,0.0642
+adapt,B100-new,Warm start (old Q table from board A),,train,810,141.0733,11.2454,10.5733,1.4323,1.0000,0.0000,0.0617
+adapt,B100-new,Warm start (old Q table from board A),,train,825,140.8467,11.0186,10.6067,1.2806,1.0000,0.0000,0.0594
+adapt,B100-new,Warm start (old Q table from board A),,train,840,141.0133,10.0009,10.5533,1.2437,1.0000,0.0000,0.0571
+adapt,B100-new,Warm start (old Q table from board A),,train,855,140.9867,10.5379,10.4733,1.0510,1.0000,0.0000,0.0549
+adapt,B100-new,Warm start (old Q table from board A),,train,870,141.0467,10.3093,10.5533,1.1746,1.0000,0.0000,0.0528
+adapt,B100-new,Warm start (old Q table from board A),,train,885,141.3733,11.0643,10.3800,1.4518,1.0000,0.0000,0.0508
+adapt,B100-new,Warm start (old Q table from board A),,train,900,141.2733,11.3712,10.3133,1.1435,1.0000,0.0000,0.0488
+adapt,B100-new,Warm start (old Q table from board A),,train,915,141.0133,10.9556,10.6267,1.1789,1.0000,0.0000,0.0470
+adapt,B100-new,Warm start (old Q table from board A),,train,930,141.4200,12.2320,10.4800,1.5797,1.0000,0.0000,0.0452
+adapt,B100-new,Warm start (old Q table from board A),,train,945,141.6000,11.1403,10.4200,1.2638,1.0000,0.0000,0.0434
+adapt,B100-new,Warm start (old Q table from board A),,train,960,141.5200,9.9476,10.4467,1.1496,1.0000,0.0000,0.0418
+adapt,B100-new,Warm start (old Q table from board A),,train,975,142.2067,10.9740,10.3333,1.4494,1.0000,0.0000,0.0402
+adapt,B100-new,Warm start (old Q table from board A),,train,990,142.2733,11.1302,10.1600,1.2981,1.0000,0.0000,0.0386
+adapt,B100-new,Warm start (old Q table from board A),,train,1005,141.7933,10.6108,10.2800,1.2312,1.0000,0.0000,0.0371
+adapt,B100-new,Warm start (old Q table from board A),,train,1020,140.9133,11.3562,10.3533,1.1818,1.0000,0.0000,0.0357
+adapt,B100-new,Warm start (old Q table from board A),,train,1035,143.5000,11.2554,10.5467,2.1816,1.0000,0.0000,0.0343
+adapt,B100-new,Warm start (old Q table from board A),,train,1050,143.5800,10.6948,10.6867,2.1182,1.0000,0.0000,0.0330
+adapt,B100-new,Warm start (old Q table from board A),,train,1065,143.9933,10.5142,10.6533,2.3704,1.0000,0.0000,0.0318
+adapt,B100-new,Warm start (old Q table from board A),,train,1080,142.7267,10.0753,10.9200,2.4213,1.0000,0.0000,0.0305
+adapt,B100-new,Warm start (old Q table from board A),,train,1095,144.5867,11.2375,10.3800,2.1947,1.0000,0.0000,0.0294
+adapt,B100-new,Warm start (old Q table from board A),,train,1110,143.1667,9.6724,10.8600,2.3007,1.0000,0.0000,0.0282
+adapt,B100-new,Warm start (old Q table from board A),,train,1125,143.6267,10.8852,10.7067,2.1213,1.0000,0.0000,0.0272
+adapt,B100-new,Warm start (old Q table from board A),,train,1140,143.3600,10.7699,10.9533,2.7036,1.0000,0.0000,0.0261
+adapt,B100-new,Warm start (old Q table from board A),,train,1155,144.1533,10.2845,10.5733,2.2578,1.0000,0.0000,0.0251
+adapt,B100-new,Warm start (old Q table from board A),,train,1170,144.4200,11.0465,10.4667,2.0846,1.0000,0.0000,0.0241
+adapt,B100-new,Warm start (old Q table from board A),,train,1185,143.3200,10.2959,10.6067,1.9865,1.0000,0.0000,0.0232
+adapt,B100-new,Warm start (old Q table from board A),,train,1200,144.0467,10.7854,10.6133,2.3034,1.0000,0.0000,0.0223
+adapt,B100-new,Warm start (old Q table from board A),,train,1215,144.4600,10.5338,10.5000,2.1359,1.0000,0.0000,0.0215
+adapt,B100-new,Warm start (old Q table from board A),,train,1230,144.4933,10.8257,10.6467,2.1660,1.0000,0.0000,0.0206
+adapt,B100-new,Warm start (old Q table from board A),,train,1245,144.3400,10.3637,10.5733,2.2214,1.0000,0.0000,0.0199
+adapt,B100-new,Warm start (old Q table from board A),,train,1260,144.4733,11.0317,10.5000,2.2586,1.0000,0.0000,0.0191
+adapt,B100-new,Warm start (old Q table from board A),,train,1275,144.8000,10.8446,10.4000,2.1764,1.0000,0.0000,0.0184
+adapt,B100-new,Warm start (old Q table from board A),,train,1290,144.6933,10.7856,10.5533,2.2641,1.0000,0.0000,0.0177
+adapt,B100-new,Warm start (old Q table from board A),,train,1305,144.6800,10.7446,10.4067,2.2194,1.0000,0.0000,0.0170
+adapt,B100-new,Warm start (old Q table from board A),,train,1320,144.5867,10.8447,10.5800,2.4432,1.0000,0.0000,0.0163
+adapt,B100-new,Warm start (old Q table from board A),,train,1335,145.1333,11.2938,10.5200,2.3300,1.0000,0.0000,0.0157
+adapt,B100-new,Warm start (old Q table from board A),,train,1350,144.7733,11.5492,10.5467,2.6086,1.0000,0.0000,0.0151
+adapt,B100-new,Warm start (old Q table from board A),,train,1365,145.0867,11.4817,10.4200,2.4881,1.0000,0.0000,0.0145
+adapt,B100-new,Warm start (old Q table from board A),,train,1380,144.9000,11.9440,10.5333,2.2566,1.0000,0.0000,0.0140
+adapt,B100-new,Warm start (old Q table from board A),,train,1395,144.4400,10.8069,10.4067,2.4540,1.0000,0.0000,0.0134
+adapt,B100-new,Warm start (old Q table from board A),,train,1410,145.4133,11.3644,10.4000,2.4446,1.0000,0.0000,0.0129
+adapt,B100-new,Warm start (old Q table from board A),,train,1425,144.4667,11.4116,10.5600,2.5340,1.0000,0.0000,0.0124
+adapt,B100-new,Warm start (old Q table from board A),,train,1440,144.8667,11.4225,10.4667,2.2974,1.0000,0.0000,0.0119
+adapt,B100-new,Warm start (old Q table from board A),,train,1455,144.6667,11.5754,10.5400,2.1966,1.0000,0.0000,0.0115
+adapt,B100-new,Warm start (old Q table from board A),,train,1470,144.7800,11.0735,10.4867,2.2098,1.0000,0.0000,0.0110
+adapt,B100-new,Warm start (old Q table from board A),,train,1485,144.7067,11.2112,10.3800,2.3086,1.0000,0.0000,0.0106
+adapt,B100-new,Warm start (old Q table from board A),,train,1500,145.0000,11.0839,10.4133,2.3040,1.0000,0.0000,0.0102
+adapt,B100-new,Warm start (old Q table from board A),,train,1515,145.0600,11.7066,10.3267,2.2729,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1530,145.4133,11.2494,10.3267,2.3146,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1545,144.5200,10.8512,10.4800,2.2909,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1560,145.1067,11.0034,10.3533,2.2864,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1575,144.9733,10.9997,10.4200,2.2406,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1590,144.9800,11.0041,10.4000,2.2291,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1605,145.1533,11.0484,10.3667,2.2884,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1620,145.1200,11.2641,10.4133,2.2753,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1635,144.5200,10.9567,10.4933,2.2847,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1650,144.7333,10.8323,10.5467,2.6653,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1665,144.9067,11.4471,10.4400,2.3571,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1680,145.2267,11.1995,10.3733,2.3056,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1695,145.1133,11.1082,10.4200,2.3423,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1710,145.1200,11.2676,10.3267,2.2469,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1725,144.8400,10.8460,10.4267,2.3022,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1740,144.8067,11.1835,10.4467,2.2118,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1755,144.6800,10.8675,10.5400,2.4864,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1770,145.0667,11.1468,10.4067,2.4433,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1785,145.0733,11.2711,10.4133,2.3836,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1800,145.0600,11.1152,10.4133,2.3414,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1815,145.3133,11.1762,10.3733,2.2735,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1830,144.8667,10.8953,10.4667,2.2814,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1845,144.9200,10.8356,10.4267,2.2593,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1860,144.8933,11.0057,10.5400,2.6847,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1875,145.3000,11.3079,10.4067,2.4790,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1890,144.8667,11.1850,10.3800,2.1938,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1905,144.8733,10.9715,10.5133,2.2430,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1920,144.7467,10.7868,10.5200,2.3960,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1935,145.2333,11.1897,10.4667,2.3965,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1950,145.2133,11.1643,10.4000,2.3524,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1965,145.4133,11.2640,10.3267,2.3116,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1980,144.8533,11.2487,10.4133,2.2755,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,1995,145.1067,11.1389,10.4533,2.3326,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2010,145.2600,11.1375,10.3533,2.2817,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2025,144.6133,11.3914,10.4267,2.1792,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2040,145.1000,11.4938,10.4600,2.5365,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2055,144.7333,10.9831,10.4133,2.3758,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2070,145.2467,11.1089,10.4067,2.3246,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2085,145.0933,11.0066,10.3667,2.3005,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2100,145.1200,11.0303,10.4400,2.3815,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2115,145.4067,11.2564,10.3467,2.3956,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2130,144.8333,11.0076,10.3867,2.2603,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2145,145.2000,11.1855,10.5133,2.5083,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2160,145.0067,11.1753,10.3933,2.2583,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2175,144.8400,10.8648,10.4400,2.3610,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2190,145.2000,11.2111,10.4000,2.3301,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2205,144.6467,10.7962,10.4533,2.3345,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2220,144.6600,11.6194,10.6000,2.2810,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2235,145.3467,11.2221,10.3267,2.3212,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2250,144.5200,11.6417,10.4200,2.3197,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2265,145.1600,11.1314,10.4800,2.4575,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2280,144.4267,11.4711,10.5133,2.4115,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2295,144.7867,11.0906,10.5067,2.2373,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2310,145.3000,11.2421,10.2867,2.2256,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2325,145.2667,11.1453,10.4333,2.2294,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2340,144.7933,11.3046,10.4933,2.4060,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2355,145.0333,11.0333,10.4533,2.4337,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2370,145.1933,11.1651,10.3267,2.2504,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2385,145.2400,11.2626,10.3733,2.3504,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2400,144.9000,10.9164,10.4333,2.3862,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2415,144.6267,10.7108,10.3667,2.1514,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2430,145.1800,11.3437,10.4333,2.3039,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2445,144.8333,10.8016,10.5933,2.6214,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2460,144.7400,11.3512,10.3867,2.2816,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2475,145.2867,11.2335,10.3867,2.3431,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2490,144.4600,10.5801,10.5800,2.4580,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2505,144.8933,10.9825,10.4400,2.1930,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2520,145.3533,11.2706,10.3067,2.3301,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2535,145.2600,11.1461,10.4267,2.3998,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2550,144.9133,11.2508,10.4200,2.2566,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2565,145.2000,11.2413,10.4267,2.5126,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2580,144.8333,11.2366,10.4333,2.2925,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2595,144.8333,11.6253,10.4600,2.2895,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2610,145.1267,11.4469,10.4200,2.3062,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2625,145.0533,11.0812,10.4933,2.2845,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2640,144.9800,10.9538,10.4667,2.4140,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2655,145.0000,11.2683,10.3333,2.2858,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2670,145.2133,11.5030,10.3867,2.2745,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2685,145.3667,11.2574,10.4867,2.4499,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2700,145.2600,11.1485,10.4400,2.4285,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2715,145.0667,11.3522,10.4067,2.3407,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2730,144.8933,11.1482,10.5333,2.3423,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2745,144.4267,10.9367,10.5333,2.3038,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2760,144.5533,10.9389,10.5133,2.4497,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2775,144.6800,11.4776,10.5000,2.2704,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2790,145.1667,11.4563,10.4600,2.4854,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2805,144.5667,11.2944,10.3067,2.1468,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2820,144.4000,10.9653,10.5533,2.2324,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2835,144.8600,11.1837,10.3667,2.2227,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2850,144.8400,11.0174,10.4000,2.2654,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2865,145.2733,11.5592,10.3867,2.2905,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2880,144.8333,11.4824,10.4333,2.2800,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2895,145.1333,11.4226,10.4267,2.3161,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2910,144.8133,11.0147,10.4933,2.4162,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2925,144.7600,10.9804,10.5667,2.2977,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2940,144.5333,10.9796,10.5200,2.3818,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2955,144.5467,10.8730,10.4400,2.3069,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2970,145.0067,11.3998,10.3733,2.2307,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,2985,145.0333,11.0118,10.3467,2.2836,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,train,3000,145.3600,11.3996,10.4067,2.3993,1.0000,0.0000,0.0100
+adapt,B100-new,Warm start (old Q table from board A),,eval,25,-940.0000,1717.4224,704.5000,475.8009,0.3000,0.4830,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,50,-720.4000,1010.2786,704.2000,476.2842,0.3000,0.4830,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,75,-549.5000,1073.6265,506.7000,519.9865,0.5000,0.5270,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,100,44.9000,267.5940,112.2000,311.9458,0.9000,0.3162,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,125,51.3000,269.7765,110.0000,312.7189,0.9000,0.3162,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,150,135.7000,10.0890,11.5000,2.1731,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,175,138.3000,11.6719,11.0000,2.3094,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,200,141.2000,11.9610,10.2000,1.7512,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,225,141.3000,11.8608,10.1000,1.5951,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,250,141.3000,11.8608,10.1000,1.5951,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,275,141.6000,11.5778,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,300,141.6000,11.5778,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,325,141.6000,11.5778,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,350,141.6000,11.5778,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,375,141.6000,11.5778,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,400,141.6000,11.5778,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,425,141.6000,11.5778,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,450,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,475,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,500,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,525,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,550,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,575,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,600,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,625,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,650,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,675,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,700,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,725,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,750,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,775,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,800,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,825,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,850,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,875,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,900,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,925,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,950,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,975,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1000,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1025,143.7000,11.9448,9.8000,1.2293,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1050,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1075,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1100,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1125,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1150,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1175,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1200,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1225,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1250,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1275,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1300,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1325,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1350,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1375,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1400,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1425,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1450,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1475,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1500,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1525,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1550,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1575,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1600,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1625,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1650,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1675,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1700,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1725,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1750,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1775,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1800,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1825,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1850,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1875,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1900,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1925,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1950,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,1975,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2000,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2025,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2050,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2075,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2100,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2125,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2150,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2175,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2200,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2225,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2250,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2275,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2300,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2325,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2350,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2375,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2400,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2425,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2450,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2475,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2500,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2525,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2550,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2575,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2600,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2625,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2650,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2675,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2700,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2725,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2750,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2775,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2800,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2825,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2850,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2875,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2900,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2925,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2950,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,2975,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,Warm start (old Q table from board A),,eval,3000,145.5000,11.3260,10.3000,2.3118,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,train,15,96.5133,10.8084,21.6533,2.9683,1.0000,0.0000,0.4910
+adapt,B100-new,From scratch (new Q table),,train,30,116.0333,6.9906,16.5867,1.7112,1.0000,0.0000,0.4721
+adapt,B100-new,From scratch (new Q table),,train,45,120.7667,4.3830,15.2267,0.8631,1.0000,0.0000,0.4540
+adapt,B100-new,From scratch (new Q table),,train,60,124.3133,5.8907,14.0133,1.0322,1.0000,0.0000,0.4366
+adapt,B100-new,From scratch (new Q table),,train,75,118.7933,6.4989,14.4067,1.2643,1.0000,0.0000,0.4199
+adapt,B100-new,From scratch (new Q table),,train,90,123.8133,6.5788,13.4533,1.2707,1.0000,0.0000,0.4038
+adapt,B100-new,From scratch (new Q table),,train,105,122.8867,4.5366,13.5667,1.0551,1.0000,0.0000,0.3883
+adapt,B100-new,From scratch (new Q table),,train,120,127.4067,7.1877,12.7267,1.1672,1.0000,0.0000,0.3734
+adapt,B100-new,From scratch (new Q table),,train,135,126.4933,5.3503,12.6733,0.9591,1.0000,0.0000,0.3590
+adapt,B100-new,From scratch (new Q table),,train,150,127.2133,5.0237,12.4133,1.1141,1.0000,0.0000,0.3453
+adapt,B100-new,From scratch (new Q table),,train,165,129.2533,4.0811,12.1067,0.4840,1.0000,0.0000,0.3320
+adapt,B100-new,From scratch (new Q table),,train,180,129.2133,4.0863,12.0733,1.0118,1.0000,0.0000,0.3193
+adapt,B100-new,From scratch (new Q table),,train,195,128.7533,5.0838,12.1133,0.4808,1.0000,0.0000,0.3070
+adapt,B100-new,From scratch (new Q table),,train,210,128.6933,6.3710,12.0333,0.6311,1.0000,0.0000,0.2953
+adapt,B100-new,From scratch (new Q table),,train,225,129.8533,7.0671,11.8400,1.1743,1.0000,0.0000,0.2839
+adapt,B100-new,From scratch (new Q table),,train,240,129.9467,6.2415,11.6733,0.9078,1.0000,0.0000,0.2730
+adapt,B100-new,From scratch (new Q table),,train,255,132.0267,4.8082,11.7067,0.7358,1.0000,0.0000,0.2626
+adapt,B100-new,From scratch (new Q table),,train,270,130.0467,5.6657,11.5533,0.6325,1.0000,0.0000,0.2525
+adapt,B100-new,From scratch (new Q table),,train,285,130.2267,4.7111,11.4133,0.6553,1.0000,0.0000,0.2428
+adapt,B100-new,From scratch (new Q table),,train,300,132.5467,5.6505,10.8933,0.6756,1.0000,0.0000,0.2335
+adapt,B100-new,From scratch (new Q table),,train,315,134.0400,6.9150,10.6600,0.5528,1.0000,0.0000,0.2245
+adapt,B100-new,From scratch (new Q table),,train,330,132.5333,5.7543,10.8667,0.4565,1.0000,0.0000,0.2159
+adapt,B100-new,From scratch (new Q table),,train,345,134.2733,6.6708,10.6267,0.6271,1.0000,0.0000,0.2076
+adapt,B100-new,From scratch (new Q table),,train,360,132.9867,6.8468,10.7200,0.7613,1.0000,0.0000,0.1997
+adapt,B100-new,From scratch (new Q table),,train,375,134.0400,7.5138,10.7467,0.8531,1.0000,0.0000,0.1920
+adapt,B100-new,From scratch (new Q table),,train,390,131.7467,6.9044,10.6933,0.5490,1.0000,0.0000,0.1846
+adapt,B100-new,From scratch (new Q table),,train,405,133.8267,4.1088,10.4600,0.4624,1.0000,0.0000,0.1776
+adapt,B100-new,From scratch (new Q table),,train,420,133.1067,6.0520,10.4267,0.6120,1.0000,0.0000,0.1707
+adapt,B100-new,From scratch (new Q table),,train,435,134.1200,7.4061,10.3600,0.8184,1.0000,0.0000,0.1642
+adapt,B100-new,From scratch (new Q table),,train,450,133.5533,6.6970,10.4133,0.5861,1.0000,0.0000,0.1579
+adapt,B100-new,From scratch (new Q table),,train,465,134.2133,6.1523,10.3667,0.6488,1.0000,0.0000,0.1518
+adapt,B100-new,From scratch (new Q table),,train,480,135.4933,7.8951,10.1533,0.6792,1.0000,0.0000,0.1460
+adapt,B100-new,From scratch (new Q table),,train,495,133.2933,4.7696,10.2667,0.4959,1.0000,0.0000,0.1404
+adapt,B100-new,From scratch (new Q table),,train,510,133.9200,6.1297,10.1933,0.4151,1.0000,0.0000,0.1350
+adapt,B100-new,From scratch (new Q table),,train,525,136.9800,8.4334,9.7667,0.7757,1.0000,0.0000,0.1298
+adapt,B100-new,From scratch (new Q table),,train,540,137.4600,8.4889,9.7533,0.5048,1.0000,0.0000,0.1249
+adapt,B100-new,From scratch (new Q table),,train,555,136.8933,7.9664,9.9467,0.4453,1.0000,0.0000,0.1201
+adapt,B100-new,From scratch (new Q table),,train,570,135.6333,6.9319,9.9933,0.4233,1.0000,0.0000,0.1155
+adapt,B100-new,From scratch (new Q table),,train,585,136.8600,9.1006,9.7467,0.7521,1.0000,0.0000,0.1110
+adapt,B100-new,From scratch (new Q table),,train,600,137.3333,8.1618,9.7000,0.5363,1.0000,0.0000,0.1068
+adapt,B100-new,From scratch (new Q table),,train,615,136.9267,8.1292,9.7200,0.5540,1.0000,0.0000,0.1027
+adapt,B100-new,From scratch (new Q table),,train,630,136.8000,7.8287,9.6133,0.5707,1.0000,0.0000,0.0987
+adapt,B100-new,From scratch (new Q table),,train,645,137.7533,9.9394,9.5800,0.5930,1.0000,0.0000,0.0950
+adapt,B100-new,From scratch (new Q table),,train,660,138.5133,9.5385,9.5467,0.7082,1.0000,0.0000,0.0913
+adapt,B100-new,From scratch (new Q table),,train,675,139.0333,9.5458,9.3667,0.6749,1.0000,0.0000,0.0878
+adapt,B100-new,From scratch (new Q table),,train,690,137.6933,9.1911,9.5267,0.6016,1.0000,0.0000,0.0844
+adapt,B100-new,From scratch (new Q table),,train,705,137.4667,9.1654,9.6200,0.6525,1.0000,0.0000,0.0812
+adapt,B100-new,From scratch (new Q table),,train,720,138.4933,9.1189,9.3867,0.6284,1.0000,0.0000,0.0781
+adapt,B100-new,From scratch (new Q table),,train,735,138.1067,7.8423,9.4333,0.5021,1.0000,0.0000,0.0751
+adapt,B100-new,From scratch (new Q table),,train,750,138.2067,9.2668,9.5267,0.6924,1.0000,0.0000,0.0722
+adapt,B100-new,From scratch (new Q table),,train,765,138.4800,7.9380,9.4400,0.5118,1.0000,0.0000,0.0694
+adapt,B100-new,From scratch (new Q table),,train,780,138.8467,9.9888,9.3067,0.6742,1.0000,0.0000,0.0668
+adapt,B100-new,From scratch (new Q table),,train,795,139.1933,10.6456,9.2467,0.7497,1.0000,0.0000,0.0642
+adapt,B100-new,From scratch (new Q table),,train,810,138.4467,9.6782,9.4200,0.6748,1.0000,0.0000,0.0617
+adapt,B100-new,From scratch (new Q table),,train,825,139.5800,9.0411,9.1533,0.5761,1.0000,0.0000,0.0594
+adapt,B100-new,From scratch (new Q table),,train,840,139.5333,9.6837,9.2467,0.5753,1.0000,0.0000,0.0571
+adapt,B100-new,From scratch (new Q table),,train,855,138.9267,8.8294,9.2733,0.4645,1.0000,0.0000,0.0549
+adapt,B100-new,From scratch (new Q table),,train,870,138.7067,8.5447,9.2467,0.4555,1.0000,0.0000,0.0528
+adapt,B100-new,From scratch (new Q table),,train,885,139.6533,9.7140,9.1333,0.5324,1.0000,0.0000,0.0508
+adapt,B100-new,From scratch (new Q table),,train,900,140.0200,9.9690,9.0933,0.5641,1.0000,0.0000,0.0488
+adapt,B100-new,From scratch (new Q table),,train,915,141.4533,9.6763,8.9733,0.3668,1.0000,0.0000,0.0470
+adapt,B100-new,From scratch (new Q table),,train,930,142.4133,11.2597,8.9133,0.5507,1.0000,0.0000,0.0452
+adapt,B100-new,From scratch (new Q table),,train,945,140.9400,10.1743,9.0200,0.4683,1.0000,0.0000,0.0434
+adapt,B100-new,From scratch (new Q table),,train,960,141.6133,10.3557,8.9200,0.5247,1.0000,0.0000,0.0418
+adapt,B100-new,From scratch (new Q table),,train,975,141.3333,10.0365,8.9533,0.5126,1.0000,0.0000,0.0402
+adapt,B100-new,From scratch (new Q table),,train,990,141.5533,10.6355,8.9533,0.4746,1.0000,0.0000,0.0386
+adapt,B100-new,From scratch (new Q table),,train,1005,140.4800,10.4407,9.0200,0.6857,1.0000,0.0000,0.0371
+adapt,B100-new,From scratch (new Q table),,train,1020,140.8933,9.3027,9.0267,0.4160,1.0000,0.0000,0.0357
+adapt,B100-new,From scratch (new Q table),,train,1035,141.7133,10.0425,8.8667,0.4848,1.0000,0.0000,0.0343
+adapt,B100-new,From scratch (new Q table),,train,1050,141.0600,11.0063,8.9533,0.5871,1.0000,0.0000,0.0330
+adapt,B100-new,From scratch (new Q table),,train,1065,140.9733,10.3151,8.9600,0.4881,1.0000,0.0000,0.0318
+adapt,B100-new,From scratch (new Q table),,train,1080,141.5733,10.4633,8.8933,0.5050,1.0000,0.0000,0.0305
+adapt,B100-new,From scratch (new Q table),,train,1095,141.8067,10.5156,8.9333,0.5277,1.0000,0.0000,0.0294
+adapt,B100-new,From scratch (new Q table),,train,1110,141.8867,10.1043,8.8400,0.4513,1.0000,0.0000,0.0282
+adapt,B100-new,From scratch (new Q table),,train,1125,141.5667,10.5072,8.8867,0.5640,1.0000,0.0000,0.0272
+adapt,B100-new,From scratch (new Q table),,train,1140,142.2933,11.2911,8.7533,0.5543,1.0000,0.0000,0.0261
+adapt,B100-new,From scratch (new Q table),,train,1155,142.4133,10.3663,8.8133,0.4917,1.0000,0.0000,0.0251
+adapt,B100-new,From scratch (new Q table),,train,1170,142.5200,11.1751,8.7533,0.5068,1.0000,0.0000,0.0241
+adapt,B100-new,From scratch (new Q table),,train,1185,141.7733,10.2744,8.8000,0.4714,1.0000,0.0000,0.0232
+adapt,B100-new,From scratch (new Q table),,train,1200,141.3067,10.6728,8.9067,0.5137,1.0000,0.0000,0.0223
+adapt,B100-new,From scratch (new Q table),,train,1215,142.3600,11.1564,8.7400,0.5591,1.0000,0.0000,0.0215
+adapt,B100-new,From scratch (new Q table),,train,1230,141.5533,10.4181,8.8467,0.4849,1.0000,0.0000,0.0206
+adapt,B100-new,From scratch (new Q table),,train,1245,142.0800,11.3000,8.8000,0.5829,1.0000,0.0000,0.0199
+adapt,B100-new,From scratch (new Q table),,train,1260,142.3133,10.8395,8.7733,0.5915,1.0000,0.0000,0.0191
+adapt,B100-new,From scratch (new Q table),,train,1275,142.5533,11.2083,8.7067,0.5409,1.0000,0.0000,0.0184
+adapt,B100-new,From scratch (new Q table),,train,1290,142.3467,10.7833,8.7133,0.5193,1.0000,0.0000,0.0177
+adapt,B100-new,From scratch (new Q table),,train,1305,142.1000,10.8772,8.7667,0.4425,1.0000,0.0000,0.0170
+adapt,B100-new,From scratch (new Q table),,train,1320,142.3067,10.9509,8.6933,0.4911,1.0000,0.0000,0.0163
+adapt,B100-new,From scratch (new Q table),,train,1335,142.3533,11.4033,8.7067,0.5553,1.0000,0.0000,0.0157
+adapt,B100-new,From scratch (new Q table),,train,1350,141.8333,10.6176,8.7400,0.5043,1.0000,0.0000,0.0151
+adapt,B100-new,From scratch (new Q table),,train,1365,142.5600,11.1744,8.7133,0.4940,1.0000,0.0000,0.0145
+adapt,B100-new,From scratch (new Q table),,train,1380,141.7933,10.6078,8.8000,0.5087,1.0000,0.0000,0.0140
+adapt,B100-new,From scratch (new Q table),,train,1395,142.7133,11.0531,8.6867,0.5068,1.0000,0.0000,0.0134
+adapt,B100-new,From scratch (new Q table),,train,1410,141.8400,10.8786,8.7467,0.5162,1.0000,0.0000,0.0129
+adapt,B100-new,From scratch (new Q table),,train,1425,142.3867,11.3749,8.6867,0.5389,1.0000,0.0000,0.0124
+adapt,B100-new,From scratch (new Q table),,train,1440,142.6733,11.0466,8.6800,0.5505,1.0000,0.0000,0.0119
+adapt,B100-new,From scratch (new Q table),,train,1455,142.4200,11.0265,8.7133,0.5287,1.0000,0.0000,0.0115
+adapt,B100-new,From scratch (new Q table),,train,1470,142.2733,11.1638,8.7067,0.5526,1.0000,0.0000,0.0110
+adapt,B100-new,From scratch (new Q table),,train,1485,142.6733,11.3136,8.6667,0.5479,1.0000,0.0000,0.0106
+adapt,B100-new,From scratch (new Q table),,train,1500,142.2867,11.1173,8.7067,0.5137,1.0000,0.0000,0.0102
+adapt,B100-new,From scratch (new Q table),,train,1515,142.6200,11.1937,8.6533,0.5104,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1530,142.1467,11.2528,8.7200,0.5162,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1545,142.3800,11.3527,8.7067,0.5279,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1560,142.5000,11.2459,8.7000,0.5317,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1575,142.6200,11.1936,8.6533,0.5095,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1590,142.3933,11.0041,8.7267,0.5052,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1605,142.1667,10.9419,8.6933,0.5069,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1620,142.1667,10.9191,8.6867,0.4849,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1635,142.4400,11.0079,8.6800,0.5181,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1650,142.6800,11.4514,8.6733,0.5807,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1665,142.4467,11.6506,8.6867,0.5675,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1680,142.7267,11.3812,8.6733,0.5438,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1695,141.9467,10.7570,8.7067,0.4737,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1710,142.5800,11.1582,8.6800,0.4917,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1725,142.6867,11.4173,8.6533,0.5229,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1740,142.3200,11.1595,8.6867,0.5269,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1755,142.4533,10.9895,8.6933,0.4840,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1770,142.3333,11.4417,8.6733,0.5465,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1785,142.7267,11.3669,8.6733,0.5319,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1800,142.2933,10.7863,8.7000,0.4557,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1815,142.3467,11.1099,8.6467,0.5019,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1830,142.4733,11.0079,8.6467,0.5164,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1845,142.4533,11.0095,8.6667,0.5038,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1860,142.4267,11.0349,8.6333,0.4891,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1875,142.6667,11.4205,8.6733,0.5263,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1890,141.9467,10.6590,8.7200,0.4352,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1905,142.7533,11.0742,8.6600,0.5062,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1920,142.7133,11.4084,8.6267,0.5118,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1935,142.5133,10.9454,8.6867,0.5193,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1950,142.1667,10.9342,8.7200,0.5026,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1965,142.3733,11.0242,8.6867,0.4798,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1980,142.7200,11.4313,8.6200,0.5343,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,1995,142.5533,11.2103,8.7200,0.5331,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2010,142.2133,10.8726,8.7200,0.5046,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2025,142.2867,11.4849,8.7200,0.6043,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2040,142.5800,11.2158,8.6800,0.5540,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2055,142.6200,10.8896,8.6800,0.5191,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2070,142.4600,11.3266,8.6733,0.5447,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2085,142.4400,11.3185,8.6933,0.5427,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2100,141.9800,10.7551,8.7333,0.5164,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2115,142.6200,11.5105,8.6533,0.5558,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2130,142.6867,11.0915,8.6533,0.4785,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2145,142.7733,11.3551,8.6267,0.5128,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2160,142.7667,11.0908,8.6333,0.5326,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2175,142.4467,10.9481,8.6867,0.4522,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2190,142.4467,11.3369,8.6933,0.5588,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2205,142.7600,11.3992,8.6533,0.5523,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2220,142.4467,11.0035,8.6867,0.5097,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2235,142.3867,11.0373,8.7600,0.5418,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2250,142.6867,11.0936,8.6667,0.4735,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2265,142.3200,11.4405,8.6933,0.5580,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2280,142.3400,10.8103,8.6600,0.4719,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2295,142.2333,10.8810,8.6867,0.5058,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2310,142.2400,10.5470,8.7067,0.4663,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2325,142.5000,10.8268,8.7000,0.4981,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2340,142.6067,11.5207,8.6667,0.5639,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2355,142.6733,10.8389,8.6933,0.5175,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2370,142.4733,10.9664,8.6600,0.4634,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2385,142.4467,11.2811,8.6867,0.4999,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2400,142.3933,10.7270,8.7267,0.5564,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2415,142.5800,11.1581,8.7067,0.4891,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2430,142.2867,10.8461,8.6933,0.5194,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2445,142.6267,11.5058,8.6467,0.5516,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2460,142.2200,10.6102,8.7133,0.4767,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2475,142.5867,11.5382,8.6267,0.5270,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2490,142.2933,11.1186,8.7000,0.5223,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2505,142.4000,11.5375,8.6933,0.5454,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2520,142.5533,11.1077,8.6467,0.5164,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2535,142.9667,11.2087,8.6533,0.5350,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2550,142.4067,11.0292,8.7267,0.5225,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2565,142.2600,10.7698,8.7200,0.4475,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2580,142.0733,11.3107,8.7467,0.5368,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2595,142.5067,11.0275,8.6267,0.5001,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2610,142.2600,10.8165,8.7200,0.5036,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2625,141.5267,10.2296,8.7800,0.4489,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2640,141.8333,10.8482,8.7533,0.4787,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2655,142.7267,11.0558,8.6733,0.5052,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2670,142.7333,11.3753,8.6667,0.5343,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2685,142.5133,11.2734,8.6867,0.5516,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2700,142.3467,10.7559,8.7133,0.5068,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2715,142.5733,11.2364,8.6267,0.5128,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2730,142.6533,11.2592,8.6867,0.4979,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2745,142.2867,10.8013,8.7067,0.4695,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2760,143.0333,11.1801,8.6467,0.5453,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2775,142.3200,10.9987,8.7533,0.4808,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2790,142.4467,10.8155,8.6933,0.4727,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2805,142.1133,10.5721,8.7533,0.4134,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2820,142.7533,11.3580,8.6467,0.5164,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2835,142.5200,11.2001,8.6933,0.4850,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2850,142.2933,11.3239,8.7467,0.5423,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2865,142.4533,11.2919,8.6800,0.5143,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2880,142.5533,11.4050,8.6667,0.5333,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2895,142.3267,11.1589,8.6667,0.5249,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2910,142.5867,11.1671,8.6733,0.5013,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2925,142.3333,10.8270,8.6733,0.4791,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2940,142.6000,11.1836,8.6733,0.5033,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2955,142.4733,11.3010,8.6600,0.5168,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2970,142.9133,11.2584,8.6267,0.5279,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,2985,144.1400,10.9475,8.6133,0.5514,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,train,3000,144.4467,12.1675,8.6733,0.6824,1.0000,0.0000,0.0100
+adapt,B100-new,From scratch (new Q table),,eval,25,137.1000,9.7120,10.3000,0.9487,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,50,137.6000,9.5708,9.8000,1.7512,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,75,135.8000,7.1305,9.3000,0.8233,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,100,135.9000,7.0781,9.2000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,125,135.9000,7.0781,9.2000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,150,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,175,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,200,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,225,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,250,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,275,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,300,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,325,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,350,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,375,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,400,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,425,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,450,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,475,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,500,138.2000,9.3903,9.0000,0.6667,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,525,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,550,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,575,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,600,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,625,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,650,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,675,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,700,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,725,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,750,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,775,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,800,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,825,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,850,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,875,140.5000,10.7005,8.8000,0.6325,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,900,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,925,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,950,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,975,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1000,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1025,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1050,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1075,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1100,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1125,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1150,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1175,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1200,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1225,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1250,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1275,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1300,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1325,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1350,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1375,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1400,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1425,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1450,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1475,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1500,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1525,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1550,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1575,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1600,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1625,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1650,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1675,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1700,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1725,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1750,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1775,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1800,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1825,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1850,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1875,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1900,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1925,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1950,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,1975,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2000,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2025,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2050,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2075,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2100,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2125,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2150,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2175,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2200,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2225,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2250,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2275,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2300,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2325,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2350,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2375,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2400,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2425,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2450,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2475,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2500,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2525,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2550,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2575,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2600,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2625,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2650,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2675,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2700,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2725,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2750,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2775,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2800,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2825,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2850,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2875,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2900,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2925,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2950,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,2975,142.8000,11.3608,8.6000,0.5164,1.0000,0.0000,0.0000
+adapt,B100-new,From scratch (new Q table),,eval,3000,145.0000,11.5950,8.5000,0.5270,1.0000,0.0000,0.0000

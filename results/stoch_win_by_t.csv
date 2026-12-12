@@ -1,0 +1,2122 @@
+board,policy,t,win_prob
+B30,Pure chance,0,0.0000
+B30,Pure chance,2,0.0000
+B30,Pure chance,4,0.0324
+B30,Pure chance,6,0.1264
+B30,Pure chance,8,0.2611
+B30,Pure chance,10,0.3935
+B30,Pure chance,12,0.5135
+B30,Pure chance,14,0.6159
+B30,Pure chance,16,0.7006
+B30,Pure chance,18,0.7689
+B30,Pure chance,20,0.8230
+B30,Pure chance,22,0.8654
+B30,Pure chance,24,0.8983
+B30,Pure chance,26,0.9235
+B30,Pure chance,28,0.9427
+B30,Pure chance,30,0.9572
+B30,Pure chance,32,0.9682
+B30,Pure chance,34,0.9764
+B30,Pure chance,36,0.9826
+B30,Pure chance,38,0.9871
+B30,Pure chance,40,0.9905
+B30,Pure chance,42,0.9931
+B30,Pure chance,44,0.9949
+B30,Pure chance,46,0.9963
+B30,Pure chance,48,0.9973
+B30,Pure chance,50,0.9980
+B30,Pure chance,52,0.9986
+B30,Pure chance,54,0.9989
+B30,Pure chance,56,0.9992
+B30,Pure chance,58,0.9994
+B30,Pure chance,60,0.9996
+B30,Pure chance,62,0.9997
+B30,Pure chance,64,0.9998
+B30,Pure chance,66,0.9998
+B30,Pure chance,68,0.9999
+B30,Pure chance,70,0.9999
+B30,Pure chance,72,0.9999
+B30,Pure chance,74,1.0000
+B30,Pure chance,76,1.0000
+B30,Pure chance,78,1.0000
+B30,Pure chance,80,1.0000
+B30,Pure chance,82,1.0000
+B30,Pure chance,84,1.0000
+B30,Pure chance,86,1.0000
+B30,Pure chance,88,1.0000
+B30,Pure chance,90,1.0000
+B30,Pure chance,92,1.0000
+B30,Pure chance,94,1.0000
+B30,Pure chance,96,1.0000
+B30,Pure chance,98,1.0000
+B30,Pure chance,100,1.0000
+B30,Pure chance,102,1.0000
+B30,Pure chance,104,1.0000
+B30,Pure chance,106,1.0000
+B30,Pure chance,108,1.0000
+B30,Pure chance,110,1.0000
+B30,Pure chance,112,1.0000
+B30,Pure chance,114,1.0000
+B30,Pure chance,116,1.0000
+B30,Pure chance,118,1.0000
+B30,Pure chance,120,1.0000
+B30,Pure chance,122,1.0000
+B30,Pure chance,124,1.0000
+B30,Pure chance,126,1.0000
+B30,Pure chance,128,1.0000
+B30,Pure chance,130,1.0000
+B30,Pure chance,132,1.0000
+B30,Pure chance,134,1.0000
+B30,Pure chance,136,1.0000
+B30,Pure chance,138,1.0000
+B30,Pure chance,140,1.0000
+B30,Pure chance,142,1.0000
+B30,Pure chance,144,1.0000
+B30,Pure chance,146,1.0000
+B30,Pure chance,148,1.0000
+B30,Pure chance,150,1.0000
+B30,Pure chance,152,1.0000
+B30,Pure chance,154,1.0000
+B30,Pure chance,156,1.0000
+B30,Pure chance,158,1.0000
+B30,Pure chance,160,1.0000
+B30,Pure chance,162,1.0000
+B30,Pure chance,164,1.0000
+B30,Pure chance,166,1.0000
+B30,Pure chance,168,1.0000
+B30,Pure chance,170,1.0000
+B30,Pure chance,172,1.0000
+B30,Pure chance,174,1.0000
+B30,Pure chance,176,1.0000
+B30,Pure chance,178,1.0000
+B30,Pure chance,180,1.0000
+B30,Pure chance,182,1.0000
+B30,Pure chance,184,1.0000
+B30,Pure chance,186,1.0000
+B30,Pure chance,188,1.0000
+B30,Pure chance,190,1.0000
+B30,Pure chance,192,1.0000
+B30,Pure chance,194,1.0000
+B30,Pure chance,196,1.0000
+B30,Pure chance,198,1.0000
+B30,Pure chance,200,1.0000
+B30,Value Iteration,0,0.0000
+B30,Value Iteration,2,0.0000
+B30,Value Iteration,4,0.0309
+B30,Value Iteration,6,0.1085
+B30,Value Iteration,8,0.2168
+B30,Value Iteration,10,0.3366
+B30,Value Iteration,12,0.4539
+B30,Value Iteration,14,0.5604
+B30,Value Iteration,16,0.6523
+B30,Value Iteration,18,0.7289
+B30,Value Iteration,20,0.7910
+B30,Value Iteration,22,0.8405
+B30,Value Iteration,24,0.8792
+B30,Value Iteration,26,0.9091
+B30,Value Iteration,28,0.9320
+B30,Value Iteration,30,0.9494
+B30,Value Iteration,32,0.9626
+B30,Value Iteration,34,0.9724
+B30,Value Iteration,36,0.9797
+B30,Value Iteration,38,0.9851
+B30,Value Iteration,40,0.9891
+B30,Value Iteration,42,0.9921
+B30,Value Iteration,44,0.9942
+B30,Value Iteration,46,0.9958
+B30,Value Iteration,48,0.9970
+B30,Value Iteration,50,0.9978
+B30,Value Iteration,52,0.9984
+B30,Value Iteration,54,0.9989
+B30,Value Iteration,56,0.9992
+B30,Value Iteration,58,0.9994
+B30,Value Iteration,60,0.9996
+B30,Value Iteration,62,0.9997
+B30,Value Iteration,64,0.9998
+B30,Value Iteration,66,0.9998
+B30,Value Iteration,68,0.9999
+B30,Value Iteration,70,0.9999
+B30,Value Iteration,72,0.9999
+B30,Value Iteration,74,1.0000
+B30,Value Iteration,76,1.0000
+B30,Value Iteration,78,1.0000
+B30,Value Iteration,80,1.0000
+B30,Value Iteration,82,1.0000
+B30,Value Iteration,84,1.0000
+B30,Value Iteration,86,1.0000
+B30,Value Iteration,88,1.0000
+B30,Value Iteration,90,1.0000
+B30,Value Iteration,92,1.0000
+B30,Value Iteration,94,1.0000
+B30,Value Iteration,96,1.0000
+B30,Value Iteration,98,1.0000
+B30,Value Iteration,100,1.0000
+B30,Value Iteration,102,1.0000
+B30,Value Iteration,104,1.0000
+B30,Value Iteration,106,1.0000
+B30,Value Iteration,108,1.0000
+B30,Value Iteration,110,1.0000
+B30,Value Iteration,112,1.0000
+B30,Value Iteration,114,1.0000
+B30,Value Iteration,116,1.0000
+B30,Value Iteration,118,1.0000
+B30,Value Iteration,120,1.0000
+B30,Value Iteration,122,1.0000
+B30,Value Iteration,124,1.0000
+B30,Value Iteration,126,1.0000
+B30,Value Iteration,128,1.0000
+B30,Value Iteration,130,1.0000
+B30,Value Iteration,132,1.0000
+B30,Value Iteration,134,1.0000
+B30,Value Iteration,136,1.0000
+B30,Value Iteration,138,1.0000
+B30,Value Iteration,140,1.0000
+B30,Value Iteration,142,1.0000
+B30,Value Iteration,144,1.0000
+B30,Value Iteration,146,1.0000
+B30,Value Iteration,148,1.0000
+B30,Value Iteration,150,1.0000
+B30,Value Iteration,152,1.0000
+B30,Value Iteration,154,1.0000
+B30,Value Iteration,156,1.0000
+B30,Value Iteration,158,1.0000
+B30,Value Iteration,160,1.0000
+B30,Value Iteration,162,1.0000
+B30,Value Iteration,164,1.0000
+B30,Value Iteration,166,1.0000
+B30,Value Iteration,168,1.0000
+B30,Value Iteration,170,1.0000
+B30,Value Iteration,172,1.0000
+B30,Value Iteration,174,1.0000
+B30,Value Iteration,176,1.0000
+B30,Value Iteration,178,1.0000
+B30,Value Iteration,180,1.0000
+B30,Value Iteration,182,1.0000
+B30,Value Iteration,184,1.0000
+B30,Value Iteration,186,1.0000
+B30,Value Iteration,188,1.0000
+B30,Value Iteration,190,1.0000
+B30,Value Iteration,192,1.0000
+B30,Value Iteration,194,1.0000
+B30,Value Iteration,196,1.0000
+B30,Value Iteration,198,1.0000
+B30,Value Iteration,200,1.0000
+B30,Q-Learning,0,0.0000
+B30,Q-Learning,2,0.0000
+B30,Q-Learning,4,0.0309
+B30,Q-Learning,6,0.1085
+B30,Q-Learning,8,0.2168
+B30,Q-Learning,10,0.3366
+B30,Q-Learning,12,0.4539
+B30,Q-Learning,14,0.5604
+B30,Q-Learning,16,0.6523
+B30,Q-Learning,18,0.7289
+B30,Q-Learning,20,0.7910
+B30,Q-Learning,22,0.8405
+B30,Q-Learning,24,0.8792
+B30,Q-Learning,26,0.9091
+B30,Q-Learning,28,0.9320
+B30,Q-Learning,30,0.9494
+B30,Q-Learning,32,0.9626
+B30,Q-Learning,34,0.9724
+B30,Q-Learning,36,0.9797
+B30,Q-Learning,38,0.9851
+B30,Q-Learning,40,0.9891
+B30,Q-Learning,42,0.9921
+B30,Q-Learning,44,0.9942
+B30,Q-Learning,46,0.9958
+B30,Q-Learning,48,0.9970
+B30,Q-Learning,50,0.9978
+B30,Q-Learning,52,0.9984
+B30,Q-Learning,54,0.9989
+B30,Q-Learning,56,0.9992
+B30,Q-Learning,58,0.9994
+B30,Q-Learning,60,0.9996
+B30,Q-Learning,62,0.9997
+B30,Q-Learning,64,0.9998
+B30,Q-Learning,66,0.9998
+B30,Q-Learning,68,0.9999
+B30,Q-Learning,70,0.9999
+B30,Q-Learning,72,0.9999
+B30,Q-Learning,74,1.0000
+B30,Q-Learning,76,1.0000
+B30,Q-Learning,78,1.0000
+B30,Q-Learning,80,1.0000
+B30,Q-Learning,82,1.0000
+B30,Q-Learning,84,1.0000
+B30,Q-Learning,86,1.0000
+B30,Q-Learning,88,1.0000
+B30,Q-Learning,90,1.0000
+B30,Q-Learning,92,1.0000
+B30,Q-Learning,94,1.0000
+B30,Q-Learning,96,1.0000
+B30,Q-Learning,98,1.0000
+B30,Q-Learning,100,1.0000
+B30,Q-Learning,102,1.0000
+B30,Q-Learning,104,1.0000
+B30,Q-Learning,106,1.0000
+B30,Q-Learning,108,1.0000
+B30,Q-Learning,110,1.0000
+B30,Q-Learning,112,1.0000
+B30,Q-Learning,114,1.0000
+B30,Q-Learning,116,1.0000
+B30,Q-Learning,118,1.0000
+B30,Q-Learning,120,1.0000
+B30,Q-Learning,122,1.0000
+B30,Q-Learning,124,1.0000
+B30,Q-Learning,126,1.0000
+B30,Q-Learning,128,1.0000
+B30,Q-Learning,130,1.0000
+B30,Q-Learning,132,1.0000
+B30,Q-Learning,134,1.0000
+B30,Q-Learning,136,1.0000
+B30,Q-Learning,138,1.0000
+B30,Q-Learning,140,1.0000
+B30,Q-Learning,142,1.0000
+B30,Q-Learning,144,1.0000
+B30,Q-Learning,146,1.0000
+B30,Q-Learning,148,1.0000
+B30,Q-Learning,150,1.0000
+B30,Q-Learning,152,1.0000
+B30,Q-Learning,154,1.0000
+B30,Q-Learning,156,1.0000
+B30,Q-Learning,158,1.0000
+B30,Q-Learning,160,1.0000
+B30,Q-Learning,162,1.0000
+B30,Q-Learning,164,1.0000
+B30,Q-Learning,166,1.0000
+B30,Q-Learning,168,1.0000
+B30,Q-Learning,170,1.0000
+B30,Q-Learning,172,1.0000
+B30,Q-Learning,174,1.0000
+B30,Q-Learning,176,1.0000
+B30,Q-Learning,178,1.0000
+B30,Q-Learning,180,1.0000
+B30,Q-Learning,182,1.0000
+B30,Q-Learning,184,1.0000
+B30,Q-Learning,186,1.0000
+B30,Q-Learning,188,1.0000
+B30,Q-Learning,190,1.0000
+B30,Q-Learning,192,1.0000
+B30,Q-Learning,194,1.0000
+B30,Q-Learning,196,1.0000
+B30,Q-Learning,198,1.0000
+B30,Q-Learning,200,1.0000
+B30,SARSA,0,0.0000
+B30,SARSA,2,0.0000
+B30,SARSA,4,0.0309
+B30,SARSA,6,0.1085
+B30,SARSA,8,0.2168
+B30,SARSA,10,0.3366
+B30,SARSA,12,0.4539
+B30,SARSA,14,0.5604
+B30,SARSA,16,0.6523
+B30,SARSA,18,0.7289
+B30,SARSA,20,0.7910
+B30,SARSA,22,0.8405
+B30,SARSA,24,0.8792
+B30,SARSA,26,0.9091
+B30,SARSA,28,0.9320
+B30,SARSA,30,0.9494
+B30,SARSA,32,0.9626
+B30,SARSA,34,0.9724
+B30,SARSA,36,0.9797
+B30,SARSA,38,0.9851
+B30,SARSA,40,0.9891
+B30,SARSA,42,0.9921
+B30,SARSA,44,0.9942
+B30,SARSA,46,0.9958
+B30,SARSA,48,0.9970
+B30,SARSA,50,0.9978
+B30,SARSA,52,0.9984
+B30,SARSA,54,0.9989
+B30,SARSA,56,0.9992
+B30,SARSA,58,0.9994
+B30,SARSA,60,0.9996
+B30,SARSA,62,0.9997
+B30,SARSA,64,0.9998
+B30,SARSA,66,0.9998
+B30,SARSA,68,0.9999
+B30,SARSA,70,0.9999
+B30,SARSA,72,0.9999
+B30,SARSA,74,1.0000
+B30,SARSA,76,1.0000
+B30,SARSA,78,1.0000
+B30,SARSA,80,1.0000
+B30,SARSA,82,1.0000
+B30,SARSA,84,1.0000
+B30,SARSA,86,1.0000
+B30,SARSA,88,1.0000
+B30,SARSA,90,1.0000
+B30,SARSA,92,1.0000
+B30,SARSA,94,1.0000
+B30,SARSA,96,1.0000
+B30,SARSA,98,1.0000
+B30,SARSA,100,1.0000
+B30,SARSA,102,1.0000
+B30,SARSA,104,1.0000
+B30,SARSA,106,1.0000
+B30,SARSA,108,1.0000
+B30,SARSA,110,1.0000
+B30,SARSA,112,1.0000
+B30,SARSA,114,1.0000
+B30,SARSA,116,1.0000
+B30,SARSA,118,1.0000
+B30,SARSA,120,1.0000
+B30,SARSA,122,1.0000
+B30,SARSA,124,1.0000
+B30,SARSA,126,1.0000
+B30,SARSA,128,1.0000
+B30,SARSA,130,1.0000
+B30,SARSA,132,1.0000
+B30,SARSA,134,1.0000
+B30,SARSA,136,1.0000
+B30,SARSA,138,1.0000
+B30,SARSA,140,1.0000
+B30,SARSA,142,1.0000
+B30,SARSA,144,1.0000
+B30,SARSA,146,1.0000
+B30,SARSA,148,1.0000
+B30,SARSA,150,1.0000
+B30,SARSA,152,1.0000
+B30,SARSA,154,1.0000
+B30,SARSA,156,1.0000
+B30,SARSA,158,1.0000
+B30,SARSA,160,1.0000
+B30,SARSA,162,1.0000
+B30,SARSA,164,1.0000
+B30,SARSA,166,1.0000
+B30,SARSA,168,1.0000
+B30,SARSA,170,1.0000
+B30,SARSA,172,1.0000
+B30,SARSA,174,1.0000
+B30,SARSA,176,1.0000
+B30,SARSA,178,1.0000
+B30,SARSA,180,1.0000
+B30,SARSA,182,1.0000
+B30,SARSA,184,1.0000
+B30,SARSA,186,1.0000
+B30,SARSA,188,1.0000
+B30,SARSA,190,1.0000
+B30,SARSA,192,1.0000
+B30,SARSA,194,1.0000
+B30,SARSA,196,1.0000
+B30,SARSA,198,1.0000
+B30,SARSA,200,1.0000
+B30,Expected SARSA,0,0.0000
+B30,Expected SARSA,2,0.0000
+B30,Expected SARSA,4,0.0309
+B30,Expected SARSA,6,0.1085
+B30,Expected SARSA,8,0.2168
+B30,Expected SARSA,10,0.3366
+B30,Expected SARSA,12,0.4539
+B30,Expected SARSA,14,0.5604
+B30,Expected SARSA,16,0.6523
+B30,Expected SARSA,18,0.7289
+B30,Expected SARSA,20,0.7910
+B30,Expected SARSA,22,0.8405
+B30,Expected SARSA,24,0.8792
+B30,Expected SARSA,26,0.9091
+B30,Expected SARSA,28,0.9320
+B30,Expected SARSA,30,0.9494
+B30,Expected SARSA,32,0.9626
+B30,Expected SARSA,34,0.9724
+B30,Expected SARSA,36,0.9797
+B30,Expected SARSA,38,0.9851
+B30,Expected SARSA,40,0.9891
+B30,Expected SARSA,42,0.9921
+B30,Expected SARSA,44,0.9942
+B30,Expected SARSA,46,0.9958
+B30,Expected SARSA,48,0.9970
+B30,Expected SARSA,50,0.9978
+B30,Expected SARSA,52,0.9984
+B30,Expected SARSA,54,0.9989
+B30,Expected SARSA,56,0.9992
+B30,Expected SARSA,58,0.9994
+B30,Expected SARSA,60,0.9996
+B30,Expected SARSA,62,0.9997
+B30,Expected SARSA,64,0.9998
+B30,Expected SARSA,66,0.9998
+B30,Expected SARSA,68,0.9999
+B30,Expected SARSA,70,0.9999
+B30,Expected SARSA,72,0.9999
+B30,Expected SARSA,74,1.0000
+B30,Expected SARSA,76,1.0000
+B30,Expected SARSA,78,1.0000
+B30,Expected SARSA,80,1.0000
+B30,Expected SARSA,82,1.0000
+B30,Expected SARSA,84,1.0000
+B30,Expected SARSA,86,1.0000
+B30,Expected SARSA,88,1.0000
+B30,Expected SARSA,90,1.0000
+B30,Expected SARSA,92,1.0000
+B30,Expected SARSA,94,1.0000
+B30,Expected SARSA,96,1.0000
+B30,Expected SARSA,98,1.0000
+B30,Expected SARSA,100,1.0000
+B30,Expected SARSA,102,1.0000
+B30,Expected SARSA,104,1.0000
+B30,Expected SARSA,106,1.0000
+B30,Expected SARSA,108,1.0000
+B30,Expected SARSA,110,1.0000
+B30,Expected SARSA,112,1.0000
+B30,Expected SARSA,114,1.0000
+B30,Expected SARSA,116,1.0000
+B30,Expected SARSA,118,1.0000
+B30,Expected SARSA,120,1.0000
+B30,Expected SARSA,122,1.0000
+B30,Expected SARSA,124,1.0000
+B30,Expected SARSA,126,1.0000
+B30,Expected SARSA,128,1.0000
+B30,Expected SARSA,130,1.0000
+B30,Expected SARSA,132,1.0000
+B30,Expected SARSA,134,1.0000
+B30,Expected SARSA,136,1.0000
+B30,Expected SARSA,138,1.0000
+B30,Expected SARSA,140,1.0000
+B30,Expected SARSA,142,1.0000
+B30,Expected SARSA,144,1.0000
+B30,Expected SARSA,146,1.0000
+B30,Expected SARSA,148,1.0000
+B30,Expected SARSA,150,1.0000
+B30,Expected SARSA,152,1.0000
+B30,Expected SARSA,154,1.0000
+B30,Expected SARSA,156,1.0000
+B30,Expected SARSA,158,1.0000
+B30,Expected SARSA,160,1.0000
+B30,Expected SARSA,162,1.0000
+B30,Expected SARSA,164,1.0000
+B30,Expected SARSA,166,1.0000
+B30,Expected SARSA,168,1.0000
+B30,Expected SARSA,170,1.0000
+B30,Expected SARSA,172,1.0000
+B30,Expected SARSA,174,1.0000
+B30,Expected SARSA,176,1.0000
+B30,Expected SARSA,178,1.0000
+B30,Expected SARSA,180,1.0000
+B30,Expected SARSA,182,1.0000
+B30,Expected SARSA,184,1.0000
+B30,Expected SARSA,186,1.0000
+B30,Expected SARSA,188,1.0000
+B30,Expected SARSA,190,1.0000
+B30,Expected SARSA,192,1.0000
+B30,Expected SARSA,194,1.0000
+B30,Expected SARSA,196,1.0000
+B30,Expected SARSA,198,1.0000
+B30,Expected SARSA,200,1.0000
+B30,Monte Carlo,0,0.0000
+B30,Monte Carlo,2,0.0000
+B30,Monte Carlo,4,0.0324
+B30,Monte Carlo,6,0.1196
+B30,Monte Carlo,8,0.2471
+B30,Monte Carlo,10,0.3906
+B30,Monte Carlo,12,0.5274
+B30,Monte Carlo,14,0.6449
+B30,Monte Carlo,16,0.7391
+B30,Monte Carlo,18,0.8113
+B30,Monte Carlo,20,0.8651
+B30,Monte Carlo,22,0.9043
+B30,Monte Carlo,24,0.9325
+B30,Monte Carlo,26,0.9526
+B30,Monte Carlo,28,0.9668
+B30,Monte Carlo,30,0.9768
+B30,Monte Carlo,32,0.9839
+B30,Monte Carlo,34,0.9888
+B30,Monte Carlo,36,0.9922
+B30,Monte Carlo,38,0.9946
+B30,Monte Carlo,40,0.9962
+B30,Monte Carlo,42,0.9974
+B30,Monte Carlo,44,0.9982
+B30,Monte Carlo,46,0.9987
+B30,Monte Carlo,48,0.9991
+B30,Monte Carlo,50,0.9994
+B30,Monte Carlo,52,0.9996
+B30,Monte Carlo,54,0.9997
+B30,Monte Carlo,56,0.9998
+B30,Monte Carlo,58,0.9999
+B30,Monte Carlo,60,0.9999
+B30,Monte Carlo,62,0.9999
+B30,Monte Carlo,64,1.0000
+B30,Monte Carlo,66,1.0000
+B30,Monte Carlo,68,1.0000
+B30,Monte Carlo,70,1.0000
+B30,Monte Carlo,72,1.0000
+B30,Monte Carlo,74,1.0000
+B30,Monte Carlo,76,1.0000
+B30,Monte Carlo,78,1.0000
+B30,Monte Carlo,80,1.0000
+B30,Monte Carlo,82,1.0000
+B30,Monte Carlo,84,1.0000
+B30,Monte Carlo,86,1.0000
+B30,Monte Carlo,88,1.0000
+B30,Monte Carlo,90,1.0000
+B30,Monte Carlo,92,1.0000
+B30,Monte Carlo,94,1.0000
+B30,Monte Carlo,96,1.0000
+B30,Monte Carlo,98,1.0000
+B30,Monte Carlo,100,1.0000
+B30,Monte Carlo,102,1.0000
+B30,Monte Carlo,104,1.0000
+B30,Monte Carlo,106,1.0000
+B30,Monte Carlo,108,1.0000
+B30,Monte Carlo,110,1.0000
+B30,Monte Carlo,112,1.0000
+B30,Monte Carlo,114,1.0000
+B30,Monte Carlo,116,1.0000
+B30,Monte Carlo,118,1.0000
+B30,Monte Carlo,120,1.0000
+B30,Monte Carlo,122,1.0000
+B30,Monte Carlo,124,1.0000
+B30,Monte Carlo,126,1.0000
+B30,Monte Carlo,128,1.0000
+B30,Monte Carlo,130,1.0000
+B30,Monte Carlo,132,1.0000
+B30,Monte Carlo,134,1.0000
+B30,Monte Carlo,136,1.0000
+B30,Monte Carlo,138,1.0000
+B30,Monte Carlo,140,1.0000
+B30,Monte Carlo,142,1.0000
+B30,Monte Carlo,144,1.0000
+B30,Monte Carlo,146,1.0000
+B30,Monte Carlo,148,1.0000
+B30,Monte Carlo,150,1.0000
+B30,Monte Carlo,152,1.0000
+B30,Monte Carlo,154,1.0000
+B30,Monte Carlo,156,1.0000
+B30,Monte Carlo,158,1.0000
+B30,Monte Carlo,160,1.0000
+B30,Monte Carlo,162,1.0000
+B30,Monte Carlo,164,1.0000
+B30,Monte Carlo,166,1.0000
+B30,Monte Carlo,168,1.0000
+B30,Monte Carlo,170,1.0000
+B30,Monte Carlo,172,1.0000
+B30,Monte Carlo,174,1.0000
+B30,Monte Carlo,176,1.0000
+B30,Monte Carlo,178,1.0000
+B30,Monte Carlo,180,1.0000
+B30,Monte Carlo,182,1.0000
+B30,Monte Carlo,184,1.0000
+B30,Monte Carlo,186,1.0000
+B30,Monte Carlo,188,1.0000
+B30,Monte Carlo,190,1.0000
+B30,Monte Carlo,192,1.0000
+B30,Monte Carlo,194,1.0000
+B30,Monte Carlo,196,1.0000
+B30,Monte Carlo,198,1.0000
+B30,Monte Carlo,200,1.0000
+B30,Double Q,0,0.0000
+B30,Double Q,2,0.0000
+B30,Double Q,4,0.0309
+B30,Double Q,6,0.1085
+B30,Double Q,8,0.2168
+B30,Double Q,10,0.3366
+B30,Double Q,12,0.4539
+B30,Double Q,14,0.5604
+B30,Double Q,16,0.6523
+B30,Double Q,18,0.7289
+B30,Double Q,20,0.7910
+B30,Double Q,22,0.8405
+B30,Double Q,24,0.8792
+B30,Double Q,26,0.9091
+B30,Double Q,28,0.9320
+B30,Double Q,30,0.9494
+B30,Double Q,32,0.9626
+B30,Double Q,34,0.9724
+B30,Double Q,36,0.9797
+B30,Double Q,38,0.9851
+B30,Double Q,40,0.9891
+B30,Double Q,42,0.9921
+B30,Double Q,44,0.9942
+B30,Double Q,46,0.9958
+B30,Double Q,48,0.9970
+B30,Double Q,50,0.9978
+B30,Double Q,52,0.9984
+B30,Double Q,54,0.9989
+B30,Double Q,56,0.9992
+B30,Double Q,58,0.9994
+B30,Double Q,60,0.9996
+B30,Double Q,62,0.9997
+B30,Double Q,64,0.9998
+B30,Double Q,66,0.9998
+B30,Double Q,68,0.9999
+B30,Double Q,70,0.9999
+B30,Double Q,72,0.9999
+B30,Double Q,74,1.0000
+B30,Double Q,76,1.0000
+B30,Double Q,78,1.0000
+B30,Double Q,80,1.0000
+B30,Double Q,82,1.0000
+B30,Double Q,84,1.0000
+B30,Double Q,86,1.0000
+B30,Double Q,88,1.0000
+B30,Double Q,90,1.0000
+B30,Double Q,92,1.0000
+B30,Double Q,94,1.0000
+B30,Double Q,96,1.0000
+B30,Double Q,98,1.0000
+B30,Double Q,100,1.0000
+B30,Double Q,102,1.0000
+B30,Double Q,104,1.0000
+B30,Double Q,106,1.0000
+B30,Double Q,108,1.0000
+B30,Double Q,110,1.0000
+B30,Double Q,112,1.0000
+B30,Double Q,114,1.0000
+B30,Double Q,116,1.0000
+B30,Double Q,118,1.0000
+B30,Double Q,120,1.0000
+B30,Double Q,122,1.0000
+B30,Double Q,124,1.0000
+B30,Double Q,126,1.0000
+B30,Double Q,128,1.0000
+B30,Double Q,130,1.0000
+B30,Double Q,132,1.0000
+B30,Double Q,134,1.0000
+B30,Double Q,136,1.0000
+B30,Double Q,138,1.0000
+B30,Double Q,140,1.0000
+B30,Double Q,142,1.0000
+B30,Double Q,144,1.0000
+B30,Double Q,146,1.0000
+B30,Double Q,148,1.0000
+B30,Double Q,150,1.0000
+B30,Double Q,152,1.0000
+B30,Double Q,154,1.0000
+B30,Double Q,156,1.0000
+B30,Double Q,158,1.0000
+B30,Double Q,160,1.0000
+B30,Double Q,162,1.0000
+B30,Double Q,164,1.0000
+B30,Double Q,166,1.0000
+B30,Double Q,168,1.0000
+B30,Double Q,170,1.0000
+B30,Double Q,172,1.0000
+B30,Double Q,174,1.0000
+B30,Double Q,176,1.0000
+B30,Double Q,178,1.0000
+B30,Double Q,180,1.0000
+B30,Double Q,182,1.0000
+B30,Double Q,184,1.0000
+B30,Double Q,186,1.0000
+B30,Double Q,188,1.0000
+B30,Double Q,190,1.0000
+B30,Double Q,192,1.0000
+B30,Double Q,194,1.0000
+B30,Double Q,196,1.0000
+B30,Double Q,198,1.0000
+B30,Double Q,200,1.0000
+B50,Pure chance,0,0.0000
+B50,Pure chance,2,0.0000
+B50,Pure chance,4,0.0000
+B50,Pure chance,6,0.0142
+B50,Pure chance,8,0.0754
+B50,Pure chance,10,0.1701
+B50,Pure chance,12,0.2797
+B50,Pure chance,14,0.3929
+B50,Pure chance,16,0.4994
+B50,Pure chance,18,0.5942
+B50,Pure chance,20,0.6756
+B50,Pure chance,22,0.7435
+B50,Pure chance,24,0.7990
+B50,Pure chance,26,0.8437
+B50,Pure chance,28,0.8793
+B50,Pure chance,30,0.9072
+B50,Pure chance,32,0.9290
+B50,Pure chance,34,0.9460
+B50,Pure chance,36,0.9590
+B50,Pure chance,38,0.9690
+B50,Pure chance,40,0.9766
+B50,Pure chance,42,0.9824
+B50,Pure chance,44,0.9868
+B50,Pure chance,46,0.9901
+B50,Pure chance,48,0.9926
+B50,Pure chance,50,0.9945
+B50,Pure chance,52,0.9959
+B50,Pure chance,54,0.9969
+B50,Pure chance,56,0.9977
+B50,Pure chance,58,0.9983
+B50,Pure chance,60,0.9987
+B50,Pure chance,62,0.9991
+B50,Pure chance,64,0.9993
+B50,Pure chance,66,0.9995
+B50,Pure chance,68,0.9996
+B50,Pure chance,70,0.9997
+B50,Pure chance,72,0.9998
+B50,Pure chance,74,0.9998
+B50,Pure chance,76,0.9999
+B50,Pure chance,78,0.9999
+B50,Pure chance,80,0.9999
+B50,Pure chance,82,1.0000
+B50,Pure chance,84,1.0000
+B50,Pure chance,86,1.0000
+B50,Pure chance,88,1.0000
+B50,Pure chance,90,1.0000
+B50,Pure chance,92,1.0000
+B50,Pure chance,94,1.0000
+B50,Pure chance,96,1.0000
+B50,Pure chance,98,1.0000
+B50,Pure chance,100,1.0000
+B50,Pure chance,102,1.0000
+B50,Pure chance,104,1.0000
+B50,Pure chance,106,1.0000
+B50,Pure chance,108,1.0000
+B50,Pure chance,110,1.0000
+B50,Pure chance,112,1.0000
+B50,Pure chance,114,1.0000
+B50,Pure chance,116,1.0000
+B50,Pure chance,118,1.0000
+B50,Pure chance,120,1.0000
+B50,Pure chance,122,1.0000
+B50,Pure chance,124,1.0000
+B50,Pure chance,126,1.0000
+B50,Pure chance,128,1.0000
+B50,Pure chance,130,1.0000
+B50,Pure chance,132,1.0000
+B50,Pure chance,134,1.0000
+B50,Pure chance,136,1.0000
+B50,Pure chance,138,1.0000
+B50,Pure chance,140,1.0000
+B50,Pure chance,142,1.0000
+B50,Pure chance,144,1.0000
+B50,Pure chance,146,1.0000
+B50,Pure chance,148,1.0000
+B50,Pure chance,150,1.0000
+B50,Pure chance,152,1.0000
+B50,Pure chance,154,1.0000
+B50,Pure chance,156,1.0000
+B50,Pure chance,158,1.0000
+B50,Pure chance,160,1.0000
+B50,Pure chance,162,1.0000
+B50,Pure chance,164,1.0000
+B50,Pure chance,166,1.0000
+B50,Pure chance,168,1.0000
+B50,Pure chance,170,1.0000
+B50,Pure chance,172,1.0000
+B50,Pure chance,174,1.0000
+B50,Pure chance,176,1.0000
+B50,Pure chance,178,1.0000
+B50,Pure chance,180,1.0000
+B50,Pure chance,182,1.0000
+B50,Pure chance,184,1.0000
+B50,Pure chance,186,1.0000
+B50,Pure chance,188,1.0000
+B50,Pure chance,190,1.0000
+B50,Pure chance,192,1.0000
+B50,Pure chance,194,1.0000
+B50,Pure chance,196,1.0000
+B50,Pure chance,198,1.0000
+B50,Pure chance,200,1.0000
+B50,Value Iteration,0,0.0000
+B50,Value Iteration,2,0.0000
+B50,Value Iteration,4,0.0000
+B50,Value Iteration,6,0.0136
+B50,Value Iteration,8,0.0724
+B50,Value Iteration,10,0.1789
+B50,Value Iteration,12,0.3121
+B50,Value Iteration,14,0.4490
+B50,Value Iteration,16,0.5739
+B50,Value Iteration,18,0.6791
+B50,Value Iteration,20,0.7633
+B50,Value Iteration,22,0.8281
+B50,Value Iteration,24,0.8766
+B50,Value Iteration,26,0.9121
+B50,Value Iteration,28,0.9379
+B50,Value Iteration,30,0.9563
+B50,Value Iteration,32,0.9694
+B50,Value Iteration,34,0.9786
+B50,Value Iteration,36,0.9851
+B50,Value Iteration,38,0.9896
+B50,Value Iteration,40,0.9927
+B50,Value Iteration,42,0.9950
+B50,Value Iteration,44,0.9965
+B50,Value Iteration,46,0.9976
+B50,Value Iteration,48,0.9983
+B50,Value Iteration,50,0.9988
+B50,Value Iteration,52,0.9992
+B50,Value Iteration,54,0.9994
+B50,Value Iteration,56,0.9996
+B50,Value Iteration,58,0.9997
+B50,Value Iteration,60,0.9998
+B50,Value Iteration,62,0.9999
+B50,Value Iteration,64,0.9999
+B50,Value Iteration,66,0.9999
+B50,Value Iteration,68,1.0000
+B50,Value Iteration,70,1.0000
+B50,Value Iteration,72,1.0000
+B50,Value Iteration,74,1.0000
+B50,Value Iteration,76,1.0000
+B50,Value Iteration,78,1.0000
+B50,Value Iteration,80,1.0000
+B50,Value Iteration,82,1.0000
+B50,Value Iteration,84,1.0000
+B50,Value Iteration,86,1.0000
+B50,Value Iteration,88,1.0000
+B50,Value Iteration,90,1.0000
+B50,Value Iteration,92,1.0000
+B50,Value Iteration,94,1.0000
+B50,Value Iteration,96,1.0000
+B50,Value Iteration,98,1.0000
+B50,Value Iteration,100,1.0000
+B50,Value Iteration,102,1.0000
+B50,Value Iteration,104,1.0000
+B50,Value Iteration,106,1.0000
+B50,Value Iteration,108,1.0000
+B50,Value Iteration,110,1.0000
+B50,Value Iteration,112,1.0000
+B50,Value Iteration,114,1.0000
+B50,Value Iteration,116,1.0000
+B50,Value Iteration,118,1.0000
+B50,Value Iteration,120,1.0000
+B50,Value Iteration,122,1.0000
+B50,Value Iteration,124,1.0000
+B50,Value Iteration,126,1.0000
+B50,Value Iteration,128,1.0000
+B50,Value Iteration,130,1.0000
+B50,Value Iteration,132,1.0000
+B50,Value Iteration,134,1.0000
+B50,Value Iteration,136,1.0000
+B50,Value Iteration,138,1.0000
+B50,Value Iteration,140,1.0000
+B50,Value Iteration,142,1.0000
+B50,Value Iteration,144,1.0000
+B50,Value Iteration,146,1.0000
+B50,Value Iteration,148,1.0000
+B50,Value Iteration,150,1.0000
+B50,Value Iteration,152,1.0000
+B50,Value Iteration,154,1.0000
+B50,Value Iteration,156,1.0000
+B50,Value Iteration,158,1.0000
+B50,Value Iteration,160,1.0000
+B50,Value Iteration,162,1.0000
+B50,Value Iteration,164,1.0000
+B50,Value Iteration,166,1.0000
+B50,Value Iteration,168,1.0000
+B50,Value Iteration,170,1.0000
+B50,Value Iteration,172,1.0000
+B50,Value Iteration,174,1.0000
+B50,Value Iteration,176,1.0000
+B50,Value Iteration,178,1.0000
+B50,Value Iteration,180,1.0000
+B50,Value Iteration,182,1.0000
+B50,Value Iteration,184,1.0000
+B50,Value Iteration,186,1.0000
+B50,Value Iteration,188,1.0000
+B50,Value Iteration,190,1.0000
+B50,Value Iteration,192,1.0000
+B50,Value Iteration,194,1.0000
+B50,Value Iteration,196,1.0000
+B50,Value Iteration,198,1.0000
+B50,Value Iteration,200,1.0000
+B50,Q-Learning,0,0.0000
+B50,Q-Learning,2,0.0000
+B50,Q-Learning,4,0.0000
+B50,Q-Learning,6,0.0108
+B50,Q-Learning,8,0.0585
+B50,Q-Learning,10,0.1508
+B50,Q-Learning,12,0.2739
+B50,Q-Learning,14,0.4071
+B50,Q-Learning,16,0.5337
+B50,Q-Learning,18,0.6440
+B50,Q-Learning,20,0.7344
+B50,Q-Learning,22,0.8053
+B50,Q-Learning,24,0.8592
+B50,Q-Learning,26,0.8993
+B50,Q-Learning,28,0.9285
+B50,Q-Learning,30,0.9495
+B50,Q-Learning,32,0.9645
+B50,Q-Learning,34,0.9751
+B50,Q-Learning,36,0.9826
+B50,Q-Learning,38,0.9879
+B50,Q-Learning,40,0.9916
+B50,Q-Learning,42,0.9941
+B50,Q-Learning,44,0.9959
+B50,Q-Learning,46,0.9972
+B50,Q-Learning,48,0.9980
+B50,Q-Learning,50,0.9986
+B50,Q-Learning,52,0.9990
+B50,Q-Learning,54,0.9993
+B50,Q-Learning,56,0.9995
+B50,Q-Learning,58,0.9997
+B50,Q-Learning,60,0.9998
+B50,Q-Learning,62,0.9998
+B50,Q-Learning,64,0.9999
+B50,Q-Learning,66,0.9999
+B50,Q-Learning,68,0.9999
+B50,Q-Learning,70,1.0000
+B50,Q-Learning,72,1.0000
+B50,Q-Learning,74,1.0000
+B50,Q-Learning,76,1.0000
+B50,Q-Learning,78,1.0000
+B50,Q-Learning,80,1.0000
+B50,Q-Learning,82,1.0000
+B50,Q-Learning,84,1.0000
+B50,Q-Learning,86,1.0000
+B50,Q-Learning,88,1.0000
+B50,Q-Learning,90,1.0000
+B50,Q-Learning,92,1.0000
+B50,Q-Learning,94,1.0000
+B50,Q-Learning,96,1.0000
+B50,Q-Learning,98,1.0000
+B50,Q-Learning,100,1.0000
+B50,Q-Learning,102,1.0000
+B50,Q-Learning,104,1.0000
+B50,Q-Learning,106,1.0000
+B50,Q-Learning,108,1.0000
+B50,Q-Learning,110,1.0000
+B50,Q-Learning,112,1.0000
+B50,Q-Learning,114,1.0000
+B50,Q-Learning,116,1.0000
+B50,Q-Learning,118,1.0000
+B50,Q-Learning,120,1.0000
+B50,Q-Learning,122,1.0000
+B50,Q-Learning,124,1.0000
+B50,Q-Learning,126,1.0000
+B50,Q-Learning,128,1.0000
+B50,Q-Learning,130,1.0000
+B50,Q-Learning,132,1.0000
+B50,Q-Learning,134,1.0000
+B50,Q-Learning,136,1.0000
+B50,Q-Learning,138,1.0000
+B50,Q-Learning,140,1.0000
+B50,Q-Learning,142,1.0000
+B50,Q-Learning,144,1.0000
+B50,Q-Learning,146,1.0000
+B50,Q-Learning,148,1.0000
+B50,Q-Learning,150,1.0000
+B50,Q-Learning,152,1.0000
+B50,Q-Learning,154,1.0000
+B50,Q-Learning,156,1.0000
+B50,Q-Learning,158,1.0000
+B50,Q-Learning,160,1.0000
+B50,Q-Learning,162,1.0000
+B50,Q-Learning,164,1.0000
+B50,Q-Learning,166,1.0000
+B50,Q-Learning,168,1.0000
+B50,Q-Learning,170,1.0000
+B50,Q-Learning,172,1.0000
+B50,Q-Learning,174,1.0000
+B50,Q-Learning,176,1.0000
+B50,Q-Learning,178,1.0000
+B50,Q-Learning,180,1.0000
+B50,Q-Learning,182,1.0000
+B50,Q-Learning,184,1.0000
+B50,Q-Learning,186,1.0000
+B50,Q-Learning,188,1.0000
+B50,Q-Learning,190,1.0000
+B50,Q-Learning,192,1.0000
+B50,Q-Learning,194,1.0000
+B50,Q-Learning,196,1.0000
+B50,Q-Learning,198,1.0000
+B50,Q-Learning,200,1.0000
+B50,SARSA,0,0.0000
+B50,SARSA,2,0.0000
+B50,SARSA,4,0.0000
+B50,SARSA,6,0.0123
+B50,SARSA,8,0.0674
+B50,SARSA,10,0.1715
+B50,SARSA,12,0.3049
+B50,SARSA,14,0.4433
+B50,SARSA,16,0.5699
+B50,SARSA,18,0.6767
+B50,SARSA,20,0.7618
+B50,SARSA,22,0.8272
+B50,SARSA,24,0.8761
+B50,SARSA,26,0.9119
+B50,SARSA,28,0.9378
+B50,SARSA,30,0.9562
+B50,SARSA,32,0.9693
+B50,SARSA,34,0.9786
+B50,SARSA,36,0.9850
+B50,SARSA,38,0.9896
+B50,SARSA,40,0.9927
+B50,SARSA,42,0.9950
+B50,SARSA,44,0.9965
+B50,SARSA,46,0.9976
+B50,SARSA,48,0.9983
+B50,SARSA,50,0.9988
+B50,SARSA,52,0.9992
+B50,SARSA,54,0.9994
+B50,SARSA,56,0.9996
+B50,SARSA,58,0.9997
+B50,SARSA,60,0.9998
+B50,SARSA,62,0.9999
+B50,SARSA,64,0.9999
+B50,SARSA,66,0.9999
+B50,SARSA,68,1.0000
+B50,SARSA,70,1.0000
+B50,SARSA,72,1.0000
+B50,SARSA,74,1.0000
+B50,SARSA,76,1.0000
+B50,SARSA,78,1.0000
+B50,SARSA,80,1.0000
+B50,SARSA,82,1.0000
+B50,SARSA,84,1.0000
+B50,SARSA,86,1.0000
+B50,SARSA,88,1.0000
+B50,SARSA,90,1.0000
+B50,SARSA,92,1.0000
+B50,SARSA,94,1.0000
+B50,SARSA,96,1.0000
+B50,SARSA,98,1.0000
+B50,SARSA,100,1.0000
+B50,SARSA,102,1.0000
+B50,SARSA,104,1.0000
+B50,SARSA,106,1.0000
+B50,SARSA,108,1.0000
+B50,SARSA,110,1.0000
+B50,SARSA,112,1.0000
+B50,SARSA,114,1.0000
+B50,SARSA,116,1.0000
+B50,SARSA,118,1.0000
+B50,SARSA,120,1.0000
+B50,SARSA,122,1.0000
+B50,SARSA,124,1.0000
+B50,SARSA,126,1.0000
+B50,SARSA,128,1.0000
+B50,SARSA,130,1.0000
+B50,SARSA,132,1.0000
+B50,SARSA,134,1.0000
+B50,SARSA,136,1.0000
+B50,SARSA,138,1.0000
+B50,SARSA,140,1.0000
+B50,SARSA,142,1.0000
+B50,SARSA,144,1.0000
+B50,SARSA,146,1.0000
+B50,SARSA,148,1.0000
+B50,SARSA,150,1.0000
+B50,SARSA,152,1.0000
+B50,SARSA,154,1.0000
+B50,SARSA,156,1.0000
+B50,SARSA,158,1.0000
+B50,SARSA,160,1.0000
+B50,SARSA,162,1.0000
+B50,SARSA,164,1.0000
+B50,SARSA,166,1.0000
+B50,SARSA,168,1.0000
+B50,SARSA,170,1.0000
+B50,SARSA,172,1.0000
+B50,SARSA,174,1.0000
+B50,SARSA,176,1.0000
+B50,SARSA,178,1.0000
+B50,SARSA,180,1.0000
+B50,SARSA,182,1.0000
+B50,SARSA,184,1.0000
+B50,SARSA,186,1.0000
+B50,SARSA,188,1.0000
+B50,SARSA,190,1.0000
+B50,SARSA,192,1.0000
+B50,SARSA,194,1.0000
+B50,SARSA,196,1.0000
+B50,SARSA,198,1.0000
+B50,SARSA,200,1.0000
+B50,Expected SARSA,0,0.0000
+B50,Expected SARSA,2,0.0000
+B50,Expected SARSA,4,0.0000
+B50,Expected SARSA,6,0.0123
+B50,Expected SARSA,8,0.0678
+B50,Expected SARSA,10,0.1726
+B50,Expected SARSA,12,0.3069
+B50,Expected SARSA,14,0.4461
+B50,Expected SARSA,16,0.5730
+B50,Expected SARSA,18,0.6797
+B50,Expected SARSA,20,0.7646
+B50,Expected SARSA,22,0.8296
+B50,Expected SARSA,24,0.8780
+B50,Expected SARSA,26,0.9133
+B50,Expected SARSA,28,0.9388
+B50,Expected SARSA,30,0.9570
+B50,Expected SARSA,32,0.9699
+B50,Expected SARSA,34,0.9790
+B50,Expected SARSA,36,0.9853
+B50,Expected SARSA,38,0.9898
+B50,Expected SARSA,40,0.9929
+B50,Expected SARSA,42,0.9951
+B50,Expected SARSA,44,0.9966
+B50,Expected SARSA,46,0.9976
+B50,Expected SARSA,48,0.9983
+B50,Expected SARSA,50,0.9988
+B50,Expected SARSA,52,0.9992
+B50,Expected SARSA,54,0.9994
+B50,Expected SARSA,56,0.9996
+B50,Expected SARSA,58,0.9997
+B50,Expected SARSA,60,0.9998
+B50,Expected SARSA,62,0.9999
+B50,Expected SARSA,64,0.9999
+B50,Expected SARSA,66,0.9999
+B50,Expected SARSA,68,1.0000
+B50,Expected SARSA,70,1.0000
+B50,Expected SARSA,72,1.0000
+B50,Expected SARSA,74,1.0000
+B50,Expected SARSA,76,1.0000
+B50,Expected SARSA,78,1.0000
+B50,Expected SARSA,80,1.0000
+B50,Expected SARSA,82,1.0000
+B50,Expected SARSA,84,1.0000
+B50,Expected SARSA,86,1.0000
+B50,Expected SARSA,88,1.0000
+B50,Expected SARSA,90,1.0000
+B50,Expected SARSA,92,1.0000
+B50,Expected SARSA,94,1.0000
+B50,Expected SARSA,96,1.0000
+B50,Expected SARSA,98,1.0000
+B50,Expected SARSA,100,1.0000
+B50,Expected SARSA,102,1.0000
+B50,Expected SARSA,104,1.0000
+B50,Expected SARSA,106,1.0000
+B50,Expected SARSA,108,1.0000
+B50,Expected SARSA,110,1.0000
+B50,Expected SARSA,112,1.0000
+B50,Expected SARSA,114,1.0000
+B50,Expected SARSA,116,1.0000
+B50,Expected SARSA,118,1.0000
+B50,Expected SARSA,120,1.0000
+B50,Expected SARSA,122,1.0000
+B50,Expected SARSA,124,1.0000
+B50,Expected SARSA,126,1.0000
+B50,Expected SARSA,128,1.0000
+B50,Expected SARSA,130,1.0000
+B50,Expected SARSA,132,1.0000
+B50,Expected SARSA,134,1.0000
+B50,Expected SARSA,136,1.0000
+B50,Expected SARSA,138,1.0000
+B50,Expected SARSA,140,1.0000
+B50,Expected SARSA,142,1.0000
+B50,Expected SARSA,144,1.0000
+B50,Expected SARSA,146,1.0000
+B50,Expected SARSA,148,1.0000
+B50,Expected SARSA,150,1.0000
+B50,Expected SARSA,152,1.0000
+B50,Expected SARSA,154,1.0000
+B50,Expected SARSA,156,1.0000
+B50,Expected SARSA,158,1.0000
+B50,Expected SARSA,160,1.0000
+B50,Expected SARSA,162,1.0000
+B50,Expected SARSA,164,1.0000
+B50,Expected SARSA,166,1.0000
+B50,Expected SARSA,168,1.0000
+B50,Expected SARSA,170,1.0000
+B50,Expected SARSA,172,1.0000
+B50,Expected SARSA,174,1.0000
+B50,Expected SARSA,176,1.0000
+B50,Expected SARSA,178,1.0000
+B50,Expected SARSA,180,1.0000
+B50,Expected SARSA,182,1.0000
+B50,Expected SARSA,184,1.0000
+B50,Expected SARSA,186,1.0000
+B50,Expected SARSA,188,1.0000
+B50,Expected SARSA,190,1.0000
+B50,Expected SARSA,192,1.0000
+B50,Expected SARSA,194,1.0000
+B50,Expected SARSA,196,1.0000
+B50,Expected SARSA,198,1.0000
+B50,Expected SARSA,200,1.0000
+B50,Monte Carlo,0,0.0000
+B50,Monte Carlo,2,0.0000
+B50,Monte Carlo,4,0.0000
+B50,Monte Carlo,6,0.0127
+B50,Monte Carlo,8,0.0741
+B50,Monte Carlo,10,0.1935
+B50,Monte Carlo,12,0.3432
+B50,Monte Carlo,14,0.4913
+B50,Monte Carlo,16,0.6195
+B50,Monte Carlo,18,0.7221
+B50,Monte Carlo,20,0.8003
+B50,Monte Carlo,22,0.8581
+B50,Monte Carlo,24,0.9000
+B50,Monte Carlo,26,0.9298
+B50,Monte Carlo,28,0.9509
+B50,Monte Carlo,30,0.9658
+B50,Monte Carlo,32,0.9761
+B50,Monte Carlo,34,0.9834
+B50,Monte Carlo,36,0.9885
+B50,Monte Carlo,38,0.9920
+B50,Monte Carlo,40,0.9944
+B50,Monte Carlo,42,0.9961
+B50,Monte Carlo,44,0.9973
+B50,Monte Carlo,46,0.9981
+B50,Monte Carlo,48,0.9987
+B50,Monte Carlo,50,0.9991
+B50,Monte Carlo,52,0.9994
+B50,Monte Carlo,54,0.9996
+B50,Monte Carlo,56,0.9997
+B50,Monte Carlo,58,0.9998
+B50,Monte Carlo,60,0.9999
+B50,Monte Carlo,62,0.9999
+B50,Monte Carlo,64,0.9999
+B50,Monte Carlo,66,1.0000
+B50,Monte Carlo,68,1.0000
+B50,Monte Carlo,70,1.0000
+B50,Monte Carlo,72,1.0000
+B50,Monte Carlo,74,1.0000
+B50,Monte Carlo,76,1.0000
+B50,Monte Carlo,78,1.0000
+B50,Monte Carlo,80,1.0000
+B50,Monte Carlo,82,1.0000
+B50,Monte Carlo,84,1.0000
+B50,Monte Carlo,86,1.0000
+B50,Monte Carlo,88,1.0000
+B50,Monte Carlo,90,1.0000
+B50,Monte Carlo,92,1.0000
+B50,Monte Carlo,94,1.0000
+B50,Monte Carlo,96,1.0000
+B50,Monte Carlo,98,1.0000
+B50,Monte Carlo,100,1.0000
+B50,Monte Carlo,102,1.0000
+B50,Monte Carlo,104,1.0000
+B50,Monte Carlo,106,1.0000
+B50,Monte Carlo,108,1.0000
+B50,Monte Carlo,110,1.0000
+B50,Monte Carlo,112,1.0000
+B50,Monte Carlo,114,1.0000
+B50,Monte Carlo,116,1.0000
+B50,Monte Carlo,118,1.0000
+B50,Monte Carlo,120,1.0000
+B50,Monte Carlo,122,1.0000
+B50,Monte Carlo,124,1.0000
+B50,Monte Carlo,126,1.0000
+B50,Monte Carlo,128,1.0000
+B50,Monte Carlo,130,1.0000
+B50,Monte Carlo,132,1.0000
+B50,Monte Carlo,134,1.0000
+B50,Monte Carlo,136,1.0000
+B50,Monte Carlo,138,1.0000
+B50,Monte Carlo,140,1.0000
+B50,Monte Carlo,142,1.0000
+B50,Monte Carlo,144,1.0000
+B50,Monte Carlo,146,1.0000
+B50,Monte Carlo,148,1.0000
+B50,Monte Carlo,150,1.0000
+B50,Monte Carlo,152,1.0000
+B50,Monte Carlo,154,1.0000
+B50,Monte Carlo,156,1.0000
+B50,Monte Carlo,158,1.0000
+B50,Monte Carlo,160,1.0000
+B50,Monte Carlo,162,1.0000
+B50,Monte Carlo,164,1.0000
+B50,Monte Carlo,166,1.0000
+B50,Monte Carlo,168,1.0000
+B50,Monte Carlo,170,1.0000
+B50,Monte Carlo,172,1.0000
+B50,Monte Carlo,174,1.0000
+B50,Monte Carlo,176,1.0000
+B50,Monte Carlo,178,1.0000
+B50,Monte Carlo,180,1.0000
+B50,Monte Carlo,182,1.0000
+B50,Monte Carlo,184,1.0000
+B50,Monte Carlo,186,1.0000
+B50,Monte Carlo,188,1.0000
+B50,Monte Carlo,190,1.0000
+B50,Monte Carlo,192,1.0000
+B50,Monte Carlo,194,1.0000
+B50,Monte Carlo,196,1.0000
+B50,Monte Carlo,198,1.0000
+B50,Monte Carlo,200,1.0000
+B50,Double Q,0,0.0000
+B50,Double Q,2,0.0000
+B50,Double Q,4,0.0000
+B50,Double Q,6,0.0122
+B50,Double Q,8,0.0654
+B50,Double Q,10,0.1627
+B50,Double Q,12,0.2853
+B50,Double Q,14,0.4123
+B50,Double Q,16,0.5300
+B50,Double Q,18,0.6317
+B50,Double Q,20,0.7157
+B50,Double Q,22,0.7831
+B50,Double Q,24,0.8360
+B50,Double Q,26,0.8769
+B50,Double Q,28,0.9082
+B50,Double Q,30,0.9318
+B50,Double Q,32,0.9496
+B50,Double Q,34,0.9629
+B50,Double Q,36,0.9728
+B50,Double Q,38,0.9801
+B50,Double Q,40,0.9855
+B50,Double Q,42,0.9894
+B50,Double Q,44,0.9923
+B50,Double Q,46,0.9944
+B50,Double Q,48,0.9960
+B50,Double Q,50,0.9971
+B50,Double Q,52,0.9979
+B50,Double Q,54,0.9985
+B50,Double Q,56,0.9989
+B50,Double Q,58,0.9992
+B50,Double Q,60,0.9994
+B50,Double Q,62,0.9996
+B50,Double Q,64,0.9997
+B50,Double Q,66,0.9998
+B50,Double Q,68,0.9999
+B50,Double Q,70,0.9999
+B50,Double Q,72,0.9999
+B50,Double Q,74,0.9999
+B50,Double Q,76,1.0000
+B50,Double Q,78,1.0000
+B50,Double Q,80,1.0000
+B50,Double Q,82,1.0000
+B50,Double Q,84,1.0000
+B50,Double Q,86,1.0000
+B50,Double Q,88,1.0000
+B50,Double Q,90,1.0000
+B50,Double Q,92,1.0000
+B50,Double Q,94,1.0000
+B50,Double Q,96,1.0000
+B50,Double Q,98,1.0000
+B50,Double Q,100,1.0000
+B50,Double Q,102,1.0000
+B50,Double Q,104,1.0000
+B50,Double Q,106,1.0000
+B50,Double Q,108,1.0000
+B50,Double Q,110,1.0000
+B50,Double Q,112,1.0000
+B50,Double Q,114,1.0000
+B50,Double Q,116,1.0000
+B50,Double Q,118,1.0000
+B50,Double Q,120,1.0000
+B50,Double Q,122,1.0000
+B50,Double Q,124,1.0000
+B50,Double Q,126,1.0000
+B50,Double Q,128,1.0000
+B50,Double Q,130,1.0000
+B50,Double Q,132,1.0000
+B50,Double Q,134,1.0000
+B50,Double Q,136,1.0000
+B50,Double Q,138,1.0000
+B50,Double Q,140,1.0000
+B50,Double Q,142,1.0000
+B50,Double Q,144,1.0000
+B50,Double Q,146,1.0000
+B50,Double Q,148,1.0000
+B50,Double Q,150,1.0000
+B50,Double Q,152,1.0000
+B50,Double Q,154,1.0000
+B50,Double Q,156,1.0000
+B50,Double Q,158,1.0000
+B50,Double Q,160,1.0000
+B50,Double Q,162,1.0000
+B50,Double Q,164,1.0000
+B50,Double Q,166,1.0000
+B50,Double Q,168,1.0000
+B50,Double Q,170,1.0000
+B50,Double Q,172,1.0000
+B50,Double Q,174,1.0000
+B50,Double Q,176,1.0000
+B50,Double Q,178,1.0000
+B50,Double Q,180,1.0000
+B50,Double Q,182,1.0000
+B50,Double Q,184,1.0000
+B50,Double Q,186,1.0000
+B50,Double Q,188,1.0000
+B50,Double Q,190,1.0000
+B50,Double Q,192,1.0000
+B50,Double Q,194,1.0000
+B50,Double Q,196,1.0000
+B50,Double Q,198,1.0000
+B50,Double Q,200,1.0000
+B100,Pure chance,0,0.0000
+B100,Pure chance,2,0.0000
+B100,Pure chance,4,0.0000
+B100,Pure chance,6,0.0000
+B100,Pure chance,8,0.0000
+B100,Pure chance,10,0.0003
+B100,Pure chance,12,0.0057
+B100,Pure chance,14,0.0257
+B100,Pure chance,16,0.0629
+B100,Pure chance,18,0.1180
+B100,Pure chance,20,0.1874
+B100,Pure chance,22,0.2645
+B100,Pure chance,24,0.3440
+B100,Pure chance,26,0.4222
+B100,Pure chance,28,0.4964
+B100,Pure chance,30,0.5649
+B100,Pure chance,32,0.6268
+B100,Pure chance,34,0.6818
+B100,Pure chance,36,0.7301
+B100,Pure chance,38,0.7720
+B100,Pure chance,40,0.8080
+B100,Pure chance,42,0.8388
+B100,Pure chance,44,0.8650
+B100,Pure chance,46,0.8872
+B100,Pure chance,48,0.9058
+B100,Pure chance,50,0.9215
+B100,Pure chance,52,0.9347
+B100,Pure chance,54,0.9457
+B100,Pure chance,56,0.9549
+B100,Pure chance,58,0.9625
+B100,Pure chance,60,0.9689
+B100,Pure chance,62,0.9742
+B100,Pure chance,64,0.9786
+B100,Pure chance,66,0.9823
+B100,Pure chance,68,0.9853
+B100,Pure chance,70,0.9878
+B100,Pure chance,72,0.9899
+B100,Pure chance,74,0.9916
+B100,Pure chance,76,0.9931
+B100,Pure chance,78,0.9943
+B100,Pure chance,80,0.9953
+B100,Pure chance,82,0.9961
+B100,Pure chance,84,0.9967
+B100,Pure chance,86,0.9973
+B100,Pure chance,88,0.9978
+B100,Pure chance,90,0.9982
+B100,Pure chance,92,0.9985
+B100,Pure chance,94,0.9987
+B100,Pure chance,96,0.9990
+B100,Pure chance,98,0.9991
+B100,Pure chance,100,0.9993
+B100,Pure chance,102,0.9994
+B100,Pure chance,104,0.9995
+B100,Pure chance,106,0.9996
+B100,Pure chance,108,0.9997
+B100,Pure chance,110,0.9997
+B100,Pure chance,112,0.9998
+B100,Pure chance,114,0.9998
+B100,Pure chance,116,0.9998
+B100,Pure chance,118,0.9999
+B100,Pure chance,120,0.9999
+B100,Pure chance,122,0.9999
+B100,Pure chance,124,0.9999
+B100,Pure chance,126,0.9999
+B100,Pure chance,128,0.9999
+B100,Pure chance,130,1.0000
+B100,Pure chance,132,1.0000
+B100,Pure chance,134,1.0000
+B100,Pure chance,136,1.0000
+B100,Pure chance,138,1.0000
+B100,Pure chance,140,1.0000
+B100,Pure chance,142,1.0000
+B100,Pure chance,144,1.0000
+B100,Pure chance,146,1.0000
+B100,Pure chance,148,1.0000
+B100,Pure chance,150,1.0000
+B100,Pure chance,152,1.0000
+B100,Pure chance,154,1.0000
+B100,Pure chance,156,1.0000
+B100,Pure chance,158,1.0000
+B100,Pure chance,160,1.0000
+B100,Pure chance,162,1.0000
+B100,Pure chance,164,1.0000
+B100,Pure chance,166,1.0000
+B100,Pure chance,168,1.0000
+B100,Pure chance,170,1.0000
+B100,Pure chance,172,1.0000
+B100,Pure chance,174,1.0000
+B100,Pure chance,176,1.0000
+B100,Pure chance,178,1.0000
+B100,Pure chance,180,1.0000
+B100,Pure chance,182,1.0000
+B100,Pure chance,184,1.0000
+B100,Pure chance,186,1.0000
+B100,Pure chance,188,1.0000
+B100,Pure chance,190,1.0000
+B100,Pure chance,192,1.0000
+B100,Pure chance,194,1.0000
+B100,Pure chance,196,1.0000
+B100,Pure chance,198,1.0000
+B100,Pure chance,200,1.0000
+B100,Value Iteration,0,0.0000
+B100,Value Iteration,2,0.0000
+B100,Value Iteration,4,0.0000
+B100,Value Iteration,6,0.0000
+B100,Value Iteration,8,0.0000
+B100,Value Iteration,10,0.0001
+B100,Value Iteration,12,0.0038
+B100,Value Iteration,14,0.0215
+B100,Value Iteration,16,0.0628
+B100,Value Iteration,18,0.1284
+B100,Value Iteration,20,0.2122
+B100,Value Iteration,22,0.3059
+B100,Value Iteration,24,0.4017
+B100,Value Iteration,26,0.4941
+B100,Value Iteration,28,0.5790
+B100,Value Iteration,30,0.6546
+B100,Value Iteration,32,0.7200
+B100,Value Iteration,34,0.7754
+B100,Value Iteration,36,0.8215
+B100,Value Iteration,38,0.8593
+B100,Value Iteration,40,0.8899
+B100,Value Iteration,42,0.9144
+B100,Value Iteration,44,0.9339
+B100,Value Iteration,46,0.9492
+B100,Value Iteration,48,0.9611
+B100,Value Iteration,50,0.9704
+B100,Value Iteration,52,0.9775
+B100,Value Iteration,54,0.9830
+B100,Value Iteration,56,0.9872
+B100,Value Iteration,58,0.9904
+B100,Value Iteration,60,0.9928
+B100,Value Iteration,62,0.9946
+B100,Value Iteration,64,0.9960
+B100,Value Iteration,66,0.9970
+B100,Value Iteration,68,0.9978
+B100,Value Iteration,70,0.9984
+B100,Value Iteration,72,0.9988
+B100,Value Iteration,74,0.9991
+B100,Value Iteration,76,0.9993
+B100,Value Iteration,78,0.9995
+B100,Value Iteration,80,0.9996
+B100,Value Iteration,82,0.9997
+B100,Value Iteration,84,0.9998
+B100,Value Iteration,86,0.9999
+B100,Value Iteration,88,0.9999
+B100,Value Iteration,90,0.9999
+B100,Value Iteration,92,0.9999
+B100,Value Iteration,94,1.0000
+B100,Value Iteration,96,1.0000
+B100,Value Iteration,98,1.0000
+B100,Value Iteration,100,1.0000
+B100,Value Iteration,102,1.0000
+B100,Value Iteration,104,1.0000
+B100,Value Iteration,106,1.0000
+B100,Value Iteration,108,1.0000
+B100,Value Iteration,110,1.0000
+B100,Value Iteration,112,1.0000
+B100,Value Iteration,114,1.0000
+B100,Value Iteration,116,1.0000
+B100,Value Iteration,118,1.0000
+B100,Value Iteration,120,1.0000
+B100,Value Iteration,122,1.0000
+B100,Value Iteration,124,1.0000
+B100,Value Iteration,126,1.0000
+B100,Value Iteration,128,1.0000
+B100,Value Iteration,130,1.0000
+B100,Value Iteration,132,1.0000
+B100,Value Iteration,134,1.0000
+B100,Value Iteration,136,1.0000
+B100,Value Iteration,138,1.0000
+B100,Value Iteration,140,1.0000
+B100,Value Iteration,142,1.0000
+B100,Value Iteration,144,1.0000
+B100,Value Iteration,146,1.0000
+B100,Value Iteration,148,1.0000
+B100,Value Iteration,150,1.0000
+B100,Value Iteration,152,1.0000
+B100,Value Iteration,154,1.0000
+B100,Value Iteration,156,1.0000
+B100,Value Iteration,158,1.0000
+B100,Value Iteration,160,1.0000
+B100,Value Iteration,162,1.0000
+B100,Value Iteration,164,1.0000
+B100,Value Iteration,166,1.0000
+B100,Value Iteration,168,1.0000
+B100,Value Iteration,170,1.0000
+B100,Value Iteration,172,1.0000
+B100,Value Iteration,174,1.0000
+B100,Value Iteration,176,1.0000
+B100,Value Iteration,178,1.0000
+B100,Value Iteration,180,1.0000
+B100,Value Iteration,182,1.0000
+B100,Value Iteration,184,1.0000
+B100,Value Iteration,186,1.0000
+B100,Value Iteration,188,1.0000
+B100,Value Iteration,190,1.0000
+B100,Value Iteration,192,1.0000
+B100,Value Iteration,194,1.0000
+B100,Value Iteration,196,1.0000
+B100,Value Iteration,198,1.0000
+B100,Value Iteration,200,1.0000
+B100,Q-Learning,0,0.0000
+B100,Q-Learning,2,0.0000
+B100,Q-Learning,4,0.0000
+B100,Q-Learning,6,0.0000
+B100,Q-Learning,8,0.0000
+B100,Q-Learning,10,0.0002
+B100,Q-Learning,12,0.0037
+B100,Q-Learning,14,0.0193
+B100,Q-Learning,16,0.0560
+B100,Q-Learning,18,0.1158
+B100,Q-Learning,20,0.1946
+B100,Q-Learning,22,0.2848
+B100,Q-Learning,24,0.3791
+B100,Q-Learning,26,0.4715
+B100,Q-Learning,28,0.5576
+B100,Q-Learning,30,0.6351
+B100,Q-Learning,32,0.7028
+B100,Q-Learning,34,0.7606
+B100,Q-Learning,36,0.8090
+B100,Q-Learning,38,0.8489
+B100,Q-Learning,40,0.8814
+B100,Q-Learning,42,0.9076
+B100,Q-Learning,44,0.9284
+B100,Q-Learning,46,0.9448
+B100,Q-Learning,48,0.9577
+B100,Q-Learning,50,0.9677
+B100,Q-Learning,52,0.9755
+B100,Q-Learning,54,0.9814
+B100,Q-Learning,56,0.9860
+B100,Q-Learning,58,0.9895
+B100,Q-Learning,60,0.9921
+B100,Q-Learning,62,0.9941
+B100,Q-Learning,64,0.9956
+B100,Q-Learning,66,0.9967
+B100,Q-Learning,68,0.9976
+B100,Q-Learning,70,0.9982
+B100,Q-Learning,72,0.9987
+B100,Q-Learning,74,0.9990
+B100,Q-Learning,76,0.9993
+B100,Q-Learning,78,0.9995
+B100,Q-Learning,80,0.9996
+B100,Q-Learning,82,0.9997
+B100,Q-Learning,84,0.9998
+B100,Q-Learning,86,0.9998
+B100,Q-Learning,88,0.9999
+B100,Q-Learning,90,0.9999
+B100,Q-Learning,92,0.9999
+B100,Q-Learning,94,1.0000
+B100,Q-Learning,96,1.0000
+B100,Q-Learning,98,1.0000
+B100,Q-Learning,100,1.0000
+B100,Q-Learning,102,1.0000
+B100,Q-Learning,104,1.0000
+B100,Q-Learning,106,1.0000
+B100,Q-Learning,108,1.0000
+B100,Q-Learning,110,1.0000
+B100,Q-Learning,112,1.0000
+B100,Q-Learning,114,1.0000
+B100,Q-Learning,116,1.0000
+B100,Q-Learning,118,1.0000
+B100,Q-Learning,120,1.0000
+B100,Q-Learning,122,1.0000
+B100,Q-Learning,124,1.0000
+B100,Q-Learning,126,1.0000
+B100,Q-Learning,128,1.0000
+B100,Q-Learning,130,1.0000
+B100,Q-Learning,132,1.0000
+B100,Q-Learning,134,1.0000
+B100,Q-Learning,136,1.0000
+B100,Q-Learning,138,1.0000
+B100,Q-Learning,140,1.0000
+B100,Q-Learning,142,1.0000
+B100,Q-Learning,144,1.0000
+B100,Q-Learning,146,1.0000
+B100,Q-Learning,148,1.0000
+B100,Q-Learning,150,1.0000
+B100,Q-Learning,152,1.0000
+B100,Q-Learning,154,1.0000
+B100,Q-Learning,156,1.0000
+B100,Q-Learning,158,1.0000
+B100,Q-Learning,160,1.0000
+B100,Q-Learning,162,1.0000
+B100,Q-Learning,164,1.0000
+B100,Q-Learning,166,1.0000
+B100,Q-Learning,168,1.0000
+B100,Q-Learning,170,1.0000
+B100,Q-Learning,172,1.0000
+B100,Q-Learning,174,1.0000
+B100,Q-Learning,176,1.0000
+B100,Q-Learning,178,1.0000
+B100,Q-Learning,180,1.0000
+B100,Q-Learning,182,1.0000
+B100,Q-Learning,184,1.0000
+B100,Q-Learning,186,1.0000
+B100,Q-Learning,188,1.0000
+B100,Q-Learning,190,1.0000
+B100,Q-Learning,192,1.0000
+B100,Q-Learning,194,1.0000
+B100,Q-Learning,196,1.0000
+B100,Q-Learning,198,1.0000
+B100,Q-Learning,200,1.0000
+B100,SARSA,0,0.0000
+B100,SARSA,2,0.0000
+B100,SARSA,4,0.0000
+B100,SARSA,6,0.0000
+B100,SARSA,8,0.0000
+B100,SARSA,10,0.0001
+B100,SARSA,12,0.0031
+B100,SARSA,14,0.0177
+B100,SARSA,16,0.0528
+B100,SARSA,18,0.1111
+B100,SARSA,20,0.1887
+B100,SARSA,22,0.2784
+B100,SARSA,24,0.3727
+B100,SARSA,26,0.4653
+B100,SARSA,28,0.5519
+B100,SARSA,30,0.6300
+B100,SARSA,32,0.6984
+B100,SARSA,34,0.7568
+B100,SARSA,36,0.8058
+B100,SARSA,38,0.8463
+B100,SARSA,40,0.8793
+B100,SARSA,42,0.9058
+B100,SARSA,44,0.9270
+B100,SARSA,46,0.9437
+B100,SARSA,48,0.9568
+B100,SARSA,50,0.9670
+B100,SARSA,52,0.9749
+B100,SARSA,54,0.9810
+B100,SARSA,56,0.9857
+B100,SARSA,58,0.9892
+B100,SARSA,60,0.9919
+B100,SARSA,62,0.9940
+B100,SARSA,64,0.9955
+B100,SARSA,66,0.9966
+B100,SARSA,68,0.9975
+B100,SARSA,70,0.9982
+B100,SARSA,72,0.9986
+B100,SARSA,74,0.9990
+B100,SARSA,76,0.9993
+B100,SARSA,78,0.9995
+B100,SARSA,80,0.9996
+B100,SARSA,82,0.9997
+B100,SARSA,84,0.9998
+B100,SARSA,86,0.9998
+B100,SARSA,88,0.9999
+B100,SARSA,90,0.9999
+B100,SARSA,92,0.9999
+B100,SARSA,94,1.0000
+B100,SARSA,96,1.0000
+B100,SARSA,98,1.0000
+B100,SARSA,100,1.0000
+B100,SARSA,102,1.0000
+B100,SARSA,104,1.0000
+B100,SARSA,106,1.0000
+B100,SARSA,108,1.0000
+B100,SARSA,110,1.0000
+B100,SARSA,112,1.0000
+B100,SARSA,114,1.0000
+B100,SARSA,116,1.0000
+B100,SARSA,118,1.0000
+B100,SARSA,120,1.0000
+B100,SARSA,122,1.0000
+B100,SARSA,124,1.0000
+B100,SARSA,126,1.0000
+B100,SARSA,128,1.0000
+B100,SARSA,130,1.0000
+B100,SARSA,132,1.0000
+B100,SARSA,134,1.0000
+B100,SARSA,136,1.0000
+B100,SARSA,138,1.0000
+B100,SARSA,140,1.0000
+B100,SARSA,142,1.0000
+B100,SARSA,144,1.0000
+B100,SARSA,146,1.0000
+B100,SARSA,148,1.0000
+B100,SARSA,150,1.0000
+B100,SARSA,152,1.0000
+B100,SARSA,154,1.0000
+B100,SARSA,156,1.0000
+B100,SARSA,158,1.0000
+B100,SARSA,160,1.0000
+B100,SARSA,162,1.0000
+B100,SARSA,164,1.0000
+B100,SARSA,166,1.0000
+B100,SARSA,168,1.0000
+B100,SARSA,170,1.0000
+B100,SARSA,172,1.0000
+B100,SARSA,174,1.0000
+B100,SARSA,176,1.0000
+B100,SARSA,178,1.0000
+B100,SARSA,180,1.0000
+B100,SARSA,182,1.0000
+B100,SARSA,184,1.0000
+B100,SARSA,186,1.0000
+B100,SARSA,188,1.0000
+B100,SARSA,190,1.0000
+B100,SARSA,192,1.0000
+B100,SARSA,194,1.0000
+B100,SARSA,196,1.0000
+B100,SARSA,198,1.0000
+B100,SARSA,200,1.0000
+B100,Expected SARSA,0,0.0000
+B100,Expected SARSA,2,0.0000
+B100,Expected SARSA,4,0.0000
+B100,Expected SARSA,6,0.0000
+B100,Expected SARSA,8,0.0000
+B100,Expected SARSA,10,0.0001
+B100,Expected SARSA,12,0.0027
+B100,Expected SARSA,14,0.0155
+B100,Expected SARSA,16,0.0473
+B100,Expected SARSA,18,0.1014
+B100,Expected SARSA,20,0.1753
+B100,Expected SARSA,22,0.2623
+B100,Expected SARSA,24,0.3554
+B100,Expected SARSA,26,0.4480
+B100,Expected SARSA,28,0.5355
+B100,Expected SARSA,30,0.6151
+B100,Expected SARSA,32,0.6853
+B100,Expected SARSA,34,0.7456
+B100,Expected SARSA,36,0.7964
+B100,Expected SARSA,38,0.8385
+B100,Expected SARSA,40,0.8730
+B100,Expected SARSA,42,0.9007
+B100,Expected SARSA,44,0.9229
+B100,Expected SARSA,46,0.9405
+B100,Expected SARSA,48,0.9543
+B100,Expected SARSA,50,0.9651
+B100,Expected SARSA,52,0.9734
+B100,Expected SARSA,54,0.9799
+B100,Expected SARSA,56,0.9848
+B100,Expected SARSA,58,0.9885
+B100,Expected SARSA,60,0.9914
+B100,Expected SARSA,62,0.9936
+B100,Expected SARSA,64,0.9952
+B100,Expected SARSA,66,0.9964
+B100,Expected SARSA,68,0.9973
+B100,Expected SARSA,70,0.9980
+B100,Expected SARSA,72,0.9985
+B100,Expected SARSA,74,0.9989
+B100,Expected SARSA,76,0.9992
+B100,Expected SARSA,78,0.9994
+B100,Expected SARSA,80,0.9996
+B100,Expected SARSA,82,0.9997
+B100,Expected SARSA,84,0.9998
+B100,Expected SARSA,86,0.9998
+B100,Expected SARSA,88,0.9999
+B100,Expected SARSA,90,0.9999
+B100,Expected SARSA,92,0.9999
+B100,Expected SARSA,94,1.0000
+B100,Expected SARSA,96,1.0000
+B100,Expected SARSA,98,1.0000
+B100,Expected SARSA,100,1.0000
+B100,Expected SARSA,102,1.0000
+B100,Expected SARSA,104,1.0000
+B100,Expected SARSA,106,1.0000
+B100,Expected SARSA,108,1.0000
+B100,Expected SARSA,110,1.0000
+B100,Expected SARSA,112,1.0000
+B100,Expected SARSA,114,1.0000
+B100,Expected SARSA,116,1.0000
+B100,Expected SARSA,118,1.0000
+B100,Expected SARSA,120,1.0000
+B100,Expected SARSA,122,1.0000
+B100,Expected SARSA,124,1.0000
+B100,Expected SARSA,126,1.0000
+B100,Expected SARSA,128,1.0000
+B100,Expected SARSA,130,1.0000
+B100,Expected SARSA,132,1.0000
+B100,Expected SARSA,134,1.0000
+B100,Expected SARSA,136,1.0000
+B100,Expected SARSA,138,1.0000
+B100,Expected SARSA,140,1.0000
+B100,Expected SARSA,142,1.0000
+B100,Expected SARSA,144,1.0000
+B100,Expected SARSA,146,1.0000
+B100,Expected SARSA,148,1.0000
+B100,Expected SARSA,150,1.0000
+B100,Expected SARSA,152,1.0000
+B100,Expected SARSA,154,1.0000
+B100,Expected SARSA,156,1.0000
+B100,Expected SARSA,158,1.0000
+B100,Expected SARSA,160,1.0000
+B100,Expected SARSA,162,1.0000
+B100,Expected SARSA,164,1.0000
+B100,Expected SARSA,166,1.0000
+B100,Expected SARSA,168,1.0000
+B100,Expected SARSA,170,1.0000
+B100,Expected SARSA,172,1.0000
+B100,Expected SARSA,174,1.0000
+B100,Expected SARSA,176,1.0000
+B100,Expected SARSA,178,1.0000
+B100,Expected SARSA,180,1.0000
+B100,Expected SARSA,182,1.0000
+B100,Expected SARSA,184,1.0000
+B100,Expected SARSA,186,1.0000
+B100,Expected SARSA,188,1.0000
+B100,Expected SARSA,190,1.0000
+B100,Expected SARSA,192,1.0000
+B100,Expected SARSA,194,1.0000
+B100,Expected SARSA,196,1.0000
+B100,Expected SARSA,198,1.0000
+B100,Expected SARSA,200,1.0000
+B100,Monte Carlo,0,0.0000
+B100,Monte Carlo,2,0.0000
+B100,Monte Carlo,4,0.0000
+B100,Monte Carlo,6,0.0000
+B100,Monte Carlo,8,0.0000
+B100,Monte Carlo,10,0.0001
+B100,Monte Carlo,12,0.0020
+B100,Monte Carlo,14,0.0129
+B100,Monte Carlo,16,0.0420
+B100,Monte Carlo,18,0.0947
+B100,Monte Carlo,20,0.1707
+B100,Monte Carlo,22,0.2642
+B100,Monte Carlo,24,0.3668
+B100,Monte Carlo,26,0.4698
+B100,Monte Carlo,28,0.5661
+B100,Monte Carlo,30,0.6516
+B100,Monte Carlo,32,0.7247
+B100,Monte Carlo,34,0.7854
+B100,Monte Carlo,36,0.8346
+B100,Monte Carlo,38,0.8739
+B100,Monte Carlo,40,0.9048
+B100,Monte Carlo,42,0.9287
+B100,Monte Carlo,44,0.9470
+B100,Monte Carlo,46,0.9609
+B100,Monte Carlo,48,0.9713
+B100,Monte Carlo,50,0.9790
+B100,Monte Carlo,52,0.9848
+B100,Monte Carlo,54,0.9890
+B100,Monte Carlo,56,0.9920
+B100,Monte Carlo,58,0.9943
+B100,Monte Carlo,60,0.9959
+B100,Monte Carlo,62,0.9971
+B100,Monte Carlo,64,0.9979
+B100,Monte Carlo,66,0.9985
+B100,Monte Carlo,68,0.9989
+B100,Monte Carlo,70,0.9992
+B100,Monte Carlo,72,0.9995
+B100,Monte Carlo,74,0.9996
+B100,Monte Carlo,76,0.9997
+B100,Monte Carlo,78,0.9998
+B100,Monte Carlo,80,0.9999
+B100,Monte Carlo,82,0.9999
+B100,Monte Carlo,84,0.9999
+B100,Monte Carlo,86,1.0000
+B100,Monte Carlo,88,1.0000
+B100,Monte Carlo,90,1.0000
+B100,Monte Carlo,92,1.0000
+B100,Monte Carlo,94,1.0000
+B100,Monte Carlo,96,1.0000
+B100,Monte Carlo,98,1.0000
+B100,Monte Carlo,100,1.0000
+B100,Monte Carlo,102,1.0000
+B100,Monte Carlo,104,1.0000
+B100,Monte Carlo,106,1.0000
+B100,Monte Carlo,108,1.0000
+B100,Monte Carlo,110,1.0000
+B100,Monte Carlo,112,1.0000
+B100,Monte Carlo,114,1.0000
+B100,Monte Carlo,116,1.0000
+B100,Monte Carlo,118,1.0000
+B100,Monte Carlo,120,1.0000
+B100,Monte Carlo,122,1.0000
+B100,Monte Carlo,124,1.0000
+B100,Monte Carlo,126,1.0000
+B100,Monte Carlo,128,1.0000
+B100,Monte Carlo,130,1.0000
+B100,Monte Carlo,132,1.0000
+B100,Monte Carlo,134,1.0000
+B100,Monte Carlo,136,1.0000
+B100,Monte Carlo,138,1.0000
+B100,Monte Carlo,140,1.0000
+B100,Monte Carlo,142,1.0000
+B100,Monte Carlo,144,1.0000
+B100,Monte Carlo,146,1.0000
+B100,Monte Carlo,148,1.0000
+B100,Monte Carlo,150,1.0000
+B100,Monte Carlo,152,1.0000
+B100,Monte Carlo,154,1.0000
+B100,Monte Carlo,156,1.0000
+B100,Monte Carlo,158,1.0000
+B100,Monte Carlo,160,1.0000
+B100,Monte Carlo,162,1.0000
+B100,Monte Carlo,164,1.0000
+B100,Monte Carlo,166,1.0000
+B100,Monte Carlo,168,1.0000
+B100,Monte Carlo,170,1.0000
+B100,Monte Carlo,172,1.0000
+B100,Monte Carlo,174,1.0000
+B100,Monte Carlo,176,1.0000
+B100,Monte Carlo,178,1.0000
+B100,Monte Carlo,180,1.0000
+B100,Monte Carlo,182,1.0000
+B100,Monte Carlo,184,1.0000
+B100,Monte Carlo,186,1.0000
+B100,Monte Carlo,188,1.0000
+B100,Monte Carlo,190,1.0000
+B100,Monte Carlo,192,1.0000
+B100,Monte Carlo,194,1.0000
+B100,Monte Carlo,196,1.0000
+B100,Monte Carlo,198,1.0000
+B100,Monte Carlo,200,1.0000
+B100,Double Q,0,0.0000
+B100,Double Q,2,0.0000
+B100,Double Q,4,0.0000
+B100,Double Q,6,0.0000
+B100,Double Q,8,0.0000
+B100,Double Q,10,0.0002
+B100,Double Q,12,0.0040
+B100,Double Q,14,0.0210
+B100,Double Q,16,0.0601
+B100,Double Q,18,0.1230
+B100,Double Q,20,0.2044
+B100,Double Q,22,0.2965
+B100,Double Q,24,0.3917
+B100,Double Q,26,0.4841
+B100,Double Q,28,0.5696
+B100,Double Q,30,0.6460
+B100,Double Q,32,0.7125
+B100,Double Q,34,0.7690
+B100,Double Q,36,0.8161
+B100,Double Q,38,0.8548
+B100,Double Q,40,0.8863
+B100,Double Q,42,0.9115
+B100,Double Q,44,0.9315
+B100,Double Q,46,0.9473
+B100,Double Q,48,0.9596
+B100,Double Q,50,0.9692
+B100,Double Q,52,0.9766
+B100,Double Q,54,0.9823
+B100,Double Q,56,0.9867
+B100,Double Q,58,0.9900
+B100,Double Q,60,0.9925
+B100,Double Q,62,0.9944
+B100,Double Q,64,0.9958
+B100,Double Q,66,0.9969
+B100,Double Q,68,0.9977
+B100,Double Q,70,0.9983
+B100,Double Q,72,0.9987
+B100,Double Q,74,0.9991
+B100,Double Q,76,0.9993
+B100,Double Q,78,0.9995
+B100,Double Q,80,0.9996
+B100,Double Q,82,0.9997
+B100,Double Q,84,0.9998
+B100,Double Q,86,0.9999
+B100,Double Q,88,0.9999
+B100,Double Q,90,0.9999
+B100,Double Q,92,0.9999
+B100,Double Q,94,1.0000
+B100,Double Q,96,1.0000
+B100,Double Q,98,1.0000
+B100,Double Q,100,1.0000
+B100,Double Q,102,1.0000
+B100,Double Q,104,1.0000
+B100,Double Q,106,1.0000
+B100,Double Q,108,1.0000
+B100,Double Q,110,1.0000
+B100,Double Q,112,1.0000
+B100,Double Q,114,1.0000
+B100,Double Q,116,1.0000
+B100,Double Q,118,1.0000
+B100,Double Q,120,1.0000
+B100,Double Q,122,1.0000
+B100,Double Q,124,1.0000
+B100,Double Q,126,1.0000
+B100,Double Q,128,1.0000
+B100,Double Q,130,1.0000
+B100,Double Q,132,1.0000
+B100,Double Q,134,1.0000
+B100,Double Q,136,1.0000
+B100,Double Q,138,1.0000
+B100,Double Q,140,1.0000
+B100,Double Q,142,1.0000
+B100,Double Q,144,1.0000
+B100,Double Q,146,1.0000
+B100,Double Q,148,1.0000
+B100,Double Q,150,1.0000
+B100,Double Q,152,1.0000
+B100,Double Q,154,1.0000
+B100,Double Q,156,1.0000
+B100,Double Q,158,1.0000
+B100,Double Q,160,1.0000
+B100,Double Q,162,1.0000
+B100,Double Q,164,1.0000
+B100,Double Q,166,1.0000
+B100,Double Q,168,1.0000
+B100,Double Q,170,1.0000
+B100,Double Q,172,1.0000
+B100,Double Q,174,1.0000
+B100,Double Q,176,1.0000
+B100,Double Q,178,1.0000
+B100,Double Q,180,1.0000
+B100,Double Q,182,1.0000
+B100,Double Q,184,1.0000
+B100,Double Q,186,1.0000
+B100,Double Q,188,1.0000
+B100,Double Q,190,1.0000
+B100,Double Q,192,1.0000
+B100,Double Q,194,1.0000
+B100,Double Q,196,1.0000
+B100,Double Q,198,1.0000
+B100,Double Q,200,1.0000

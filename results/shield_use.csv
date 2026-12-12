@@ -1,0 +1,129 @@
+board,policy,snake_from,snake_len,times_blocked_per_game
+B30,Value Iteration,12,11,0.1810
+B30,Value Iteration,23,13,0.1237
+B30,Value Iteration,28,15,0.2507
+B30,Rule: first snake,12,11,0.1810
+B30,Rule: first snake,23,13,0.1237
+B30,Rule: first snake,28,15,0.2507
+B30,Value Iteration (fewest moves),12,11,0.1810
+B30,Value Iteration (fewest moves),23,13,0.1237
+B30,Value Iteration (fewest moves),28,15,0.2507
+B30,Q-Learning,12,11,0.1810
+B30,Q-Learning,23,13,0.1237
+B30,Q-Learning,28,15,0.2507
+B30,SARSA,12,11,0.1810
+B30,SARSA,23,13,0.1237
+B30,SARSA,28,15,0.2507
+B30,Expected SARSA,12,11,0.1810
+B30,Expected SARSA,23,13,0.1237
+B30,Expected SARSA,28,15,0.2507
+B30,Double Q,12,11,0.1810
+B30,Double Q,23,13,0.1237
+B30,Double Q,28,15,0.2507
+B30,Monte Carlo,12,11,0.1650
+B30,Monte Carlo,23,13,0.1023
+B30,Monte Carlo,28,15,0.2277
+B50,Value Iteration,10,7,0.2800
+B50,Value Iteration,24,18,0.1493
+B50,Value Iteration,36,23,0.0883
+B50,Value Iteration,41,11,0.0350
+B50,Value Iteration,43,18,0.0310
+B50,Rule: first snake,10,7,0.2800
+B50,Rule: first snake,24,18,0.1493
+B50,Rule: first snake,36,23,0.0883
+B50,Rule: first snake,41,11,0.0350
+B50,Rule: first snake,43,18,0.0310
+B50,Value Iteration (fewest moves),10,7,0.2800
+B50,Value Iteration (fewest moves),24,18,0.1493
+B50,Value Iteration (fewest moves),36,23,0.0883
+B50,Value Iteration (fewest moves),41,11,0.0350
+B50,Value Iteration (fewest moves),43,18,0.0310
+B50,Q-Learning,10,7,0.2800
+B50,Q-Learning,24,18,0.1493
+B50,Q-Learning,36,23,0.0883
+B50,Q-Learning,41,11,0.0350
+B50,Q-Learning,43,18,0.0310
+B50,SARSA,10,7,0.2800
+B50,SARSA,24,18,0.1493
+B50,SARSA,36,23,0.0883
+B50,SARSA,41,11,0.0350
+B50,SARSA,43,18,0.0310
+B50,Expected SARSA,10,7,0.2800
+B50,Expected SARSA,24,18,0.1493
+B50,Expected SARSA,36,23,0.0883
+B50,Expected SARSA,41,11,0.0350
+B50,Expected SARSA,43,18,0.0310
+B50,Double Q,10,7,0.2800
+B50,Double Q,24,18,0.1493
+B50,Double Q,36,23,0.0883
+B50,Double Q,41,11,0.0350
+B50,Double Q,43,18,0.0310
+B50,Monte Carlo,10,7,0.2863
+B50,Monte Carlo,24,18,0.1300
+B50,Monte Carlo,36,23,0.0807
+B50,Monte Carlo,41,11,0.0283
+B50,Monte Carlo,43,18,0.0233
+B100,Value Iteration,25,18,0.1977
+B100,Value Iteration,60,22,0.0000
+B100,Value Iteration,64,36,0.0000
+B100,Value Iteration,66,14,0.0000
+B100,Value Iteration,74,13,0.1203
+B100,Value Iteration,76,46,0.0000
+B100,Value Iteration,82,27,0.0910
+B100,Value Iteration,95,16,0.1610
+B100,Rule: first snake,25,18,0.2050
+B100,Rule: first snake,60,22,0.1003
+B100,Rule: first snake,64,36,0.0700
+B100,Rule: first snake,66,14,0.0410
+B100,Rule: first snake,74,13,0.0683
+B100,Rule: first snake,76,46,0.1010
+B100,Rule: first snake,82,27,0.0673
+B100,Rule: first snake,95,16,0.1020
+B100,Value Iteration (fewest moves),25,18,0.2020
+B100,Value Iteration (fewest moves),60,22,0.0000
+B100,Value Iteration (fewest moves),64,36,0.0000
+B100,Value Iteration (fewest moves),66,14,0.0000
+B100,Value Iteration (fewest moves),74,13,0.0000
+B100,Value Iteration (fewest moves),76,46,0.1393
+B100,Value Iteration (fewest moves),82,27,0.0837
+B100,Value Iteration (fewest moves),95,16,0.1690
+B100,Q-Learning,25,18,0.2060
+B100,Q-Learning,60,22,0.0220
+B100,Q-Learning,64,36,0.0000
+B100,Q-Learning,66,14,0.0460
+B100,Q-Learning,74,13,0.0977
+B100,Q-Learning,76,46,0.0547
+B100,Q-Learning,82,27,0.0823
+B100,Q-Learning,95,16,0.1387
+B100,SARSA,25,18,0.2073
+B100,SARSA,60,22,0.0000
+B100,SARSA,64,36,0.0000
+B100,SARSA,66,14,0.0463
+B100,SARSA,74,13,0.0940
+B100,SARSA,76,46,0.1187
+B100,SARSA,82,27,0.0740
+B100,SARSA,95,16,0.1347
+B100,Expected SARSA,25,18,0.2060
+B100,Expected SARSA,60,22,0.0000
+B100,Expected SARSA,64,36,0.0000
+B100,Expected SARSA,66,14,0.0490
+B100,Expected SARSA,74,13,0.1047
+B100,Expected SARSA,76,46,0.0317
+B100,Expected SARSA,82,27,0.0840
+B100,Expected SARSA,95,16,0.1473
+B100,Double Q,25,18,0.2073
+B100,Double Q,60,22,0.0197
+B100,Double Q,64,36,0.0000
+B100,Double Q,66,14,0.0450
+B100,Double Q,74,13,0.0903
+B100,Double Q,76,46,0.0997
+B100,Double Q,82,27,0.0757
+B100,Double Q,95,16,0.1347
+B100,Monte Carlo,25,18,0.1687
+B100,Monte Carlo,60,22,0.0000
+B100,Monte Carlo,64,36,0.0000
+B100,Monte Carlo,66,14,0.0340
+B100,Monte Carlo,74,13,0.0813
+B100,Monte Carlo,76,46,0.0333
+B100,Monte Carlo,82,27,0.0993
+B100,Monte Carlo,95,16,0.1627
